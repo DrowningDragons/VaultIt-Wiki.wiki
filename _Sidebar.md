@@ -46,6 +46,7 @@ _Getting the most out of VaultIt_
  * [Vault Settings](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Settings) [[ V ]](comingsoon)
  * [Vault Direction](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Direction) [[ V ]](comingsoon)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
+ * [Preventing Vaulting](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Preventing-Vaulting) [[ V ]](comingsoon)
 ## Community User Tutorials
 _Tutorials contributed by community members_
 ## Troubleshooting
