@@ -39,11 +39,12 @@ _Finish getting your project setup and checking everything over_
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](comingsoon)
  * [Animation Graph Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Graph-Setup) [[ V ]](comingsoon)
-## Core Knowledge
-_Prerequisite knowledge for using VaultIt_
- * [Animation Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Setup) [[ V ]](comingsoon)
-## Customizing Features
+## Knowledge & Features
 _Getting the most out of VaultIt_
+
+ * [Custom Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Custom-Animations) [[ V ]](comingsoon)
+ * [Vault Settings](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Settings) [[ V ]](comingsoon)
+ * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
 ## Community User Tutorials
 _Tutorials contributed by community members_
 ## Troubleshooting
