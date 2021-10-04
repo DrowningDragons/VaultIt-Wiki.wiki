@@ -14,25 +14,6 @@
 _It depends on your project setup or intentions_
 
 ### [Which tutorial is right for me?](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
-
-[_Watch first if using an extra C++ character plugin_](comingsoon)  [[ V ]](comingsoon)
-
-### With MoveIt!
-[_(Marketplace Link)_](https://www.unrealengine.com/marketplace/moveit-locomotion-system)
-  * Project using GAS
-    * [Blueprint](comingsoon)  [[ V ]](comingsoon)
-    * [C++](comingsoon)  [[ V ]](comingsoon)
-  * Project without GAS (or New Project)
-    * [Blueprint](comingsoon)  [[ V ]](comingsoon)
-    * [C++](comingsoon)  [[ V ]](comingsoon)
-### Without MoveIt!
-  * Project using GAS
-    * [Blueprint](comingsoon)  [[ V ]](comingsoon)
-    * [C++](comingsoon)  [[ V ]](comingsoon)
-  * Project without GAS (or New Project)
-    * [Blueprint](comingsoon)  [[ V ]](comingsoon)
-    * [C++](comingsoon)  [[ V ]](comingsoon)
-
 ## Getting Setup
 _Finish getting your project setup and checking everything over_
 
