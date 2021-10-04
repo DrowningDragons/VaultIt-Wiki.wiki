@@ -13,6 +13,8 @@
 
 _It depends on your project setup or intentions_
 
+_You may need to watch another if you're using another character plugin_
+
 ### [Which tutorial is right for me?](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 
 ### With MoveIt!
