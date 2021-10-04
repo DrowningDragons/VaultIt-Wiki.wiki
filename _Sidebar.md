@@ -17,6 +17,7 @@ _It depends on your project setup or intentions_
 
 ### With MoveIt!
 [_(Marketplace Link)_](https://www.unrealengine.com/marketplace/moveit-locomotion-system)
+  * [Using another character plugin](comingsoon)  [[ V ]](comingsoon)
   * Project using GAS
     * [Blueprint](comingsoon)  [[ V ]](comingsoon)
     * [C++](comingsoon)  [[ V ]](comingsoon)
