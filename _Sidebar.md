@@ -13,9 +13,9 @@
 
 _It depends on your project setup or intentions_
 
-[_Watch first if using an extra C++ character plugin_](comingsoon)  [[ V ]](comingsoon)
-
 ### [Which tutorial is right for me?](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
+
+[_Watch first if using an extra C++ character plugin_](comingsoon)  [[ V ]](comingsoon)
 
 ### With MoveIt!
 [_(Marketplace Link)_](https://www.unrealengine.com/marketplace/moveit-locomotion-system)
