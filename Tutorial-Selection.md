@@ -9,7 +9,7 @@
 
 ## Am I using a Blueprint or C++ project?
 
-It depends on what your character inherits from.
+It depends on what your character inherits from - not whether your project has code or not.
 
 If your character ever inherits from a C++ class besides ACharacter, then you are using a C++ project.
 
