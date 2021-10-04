@@ -27,7 +27,7 @@ Otherwise for the sake of this tutorial, you are using a Blueprint project.
 The first consideration you should make is are you using the [MoveIt! Multiplayer Locomotion System](https://www.unrealengine.com/marketplace/moveit-locomotion-system) or not, because it comes with a bridge plugin for VaultIt that does the heavy lifting for you.
 
 ### Is it a new project?
-[Simply download the project here and you're ready to go](doesnt exist yet)
+[Simply download the project here and you're ready to go](doesntexistyet)
 
 ### Is your project already using GAS?
 [For blueprint projects, use this tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/moveit-gas-bp-pathway)
@@ -42,7 +42,7 @@ The first consideration you should make is are you using the [MoveIt! Multiplaye
 ## Not using MoveIt?
 
 ### Is it a new project?
-[Simply download the project here and you're ready to go](doesnt exist yet)
+[Simply download the project here and you're ready to go](doesntexistyet)
 
 ### Is your project already using GAS?
 [For blueprint projects, use this tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/gas-bp-pathway)
