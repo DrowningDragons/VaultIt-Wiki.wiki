@@ -7,7 +7,7 @@
 ***
 
 
-## Am I considered to be using a Blueprint or C++ project?
+## Am I using a Blueprint or C++ project?
 
 It depends on what your character inherits from.
 
