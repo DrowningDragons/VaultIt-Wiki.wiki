@@ -44,6 +44,7 @@ _Getting the most out of VaultIt_
 
  * [Custom Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Custom-Animations) [[ V ]](comingsoon)
  * [Vault Settings](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Settings) [[ V ]](comingsoon)
+ * [Vault Direction](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Direction) [[ V ]](comingsoon)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
 ## Community User Tutorials
 _Tutorials contributed by community members_
