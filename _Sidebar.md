@@ -24,7 +24,7 @@ _It depends on your project setup or intentions_
     * [Blueprint](comingsoon)  [[ V ]](comingsoon)
     * [C++](comingsoon)  [[ V ]](comingsoon)
 ### Without MoveIt!
-  * [Project with existing character plugin](comingsoon)  [[ V ]](comingsoon)
+  * [Project with other character plugin](comingsoon)  [[ V ]](comingsoon)
   * Project using GAS
     * [Blueprint](comingsoon)  [[ V ]](comingsoon)
     * [C++](comingsoon)  [[ V ]](comingsoon)
