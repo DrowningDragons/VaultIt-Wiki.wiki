@@ -13,7 +13,7 @@
 
 _It depends on your project setup or intentions_
 
-### [Which tutorial is right for me?](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
+### [Tutorial Selection Page](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
 ## Getting Setup
 _Finish getting your project setup and checking everything over_
 
