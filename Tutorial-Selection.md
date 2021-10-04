@@ -39,7 +39,7 @@ The first consideration you should make is are you using the [MoveIt! Multiplaye
 ### Is your project already using GAS?
 [For blueprint projects, use this tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/gas-bp-pathway)
 
-[For C++ projects, use this tutorial]((https://github.com/DrowningDragons/VaultIt-Wiki/wiki/gas-cpp-pathway))
+[For C++ projects, use this tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/gas-cpp-pathway)
 
 ### Is your project not using GAS?
 [For blueprint projects, use this tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/bp-pathway)
