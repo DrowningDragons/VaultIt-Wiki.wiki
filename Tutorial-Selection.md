@@ -44,7 +44,7 @@ Then add MoveIt and VaultIt to your plugins folder and you're ready to go!
 ## Not using MoveIt?
 
 ### Is it a new project?
-[Download the project here](doesntexistyet)
+[Download the premade project here](doesntexistyet)
 
 Then add VaultIt to your plugins folder and you're ready to go!
 
