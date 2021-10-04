@@ -13,13 +13,12 @@
 
 _It depends on your project setup or intentions_
 
-_You may need to watch another if you're using another character plugin_
+[_Watch first if using an extra C++ character plugin_](comingsoon)  [[ V ]](comingsoon)
 
 ### [Which tutorial is right for me?](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 
 ### With MoveIt!
 [_(Marketplace Link)_](https://www.unrealengine.com/marketplace/moveit-locomotion-system)
-  * [Using another character plugin](comingsoon)  [[ V ]](comingsoon)
   * Project using GAS
     * [Blueprint](comingsoon)  [[ V ]](comingsoon)
     * [C++](comingsoon)  [[ V ]](comingsoon)
@@ -27,7 +26,6 @@ _You may need to watch another if you're using another character plugin_
     * [Blueprint](comingsoon)  [[ V ]](comingsoon)
     * [C++](comingsoon)  [[ V ]](comingsoon)
 ### Without MoveIt!
-  * [Using another character plugin](comingsoon)  [[ V ]](comingsoon)
   * Project using GAS
     * [Blueprint](comingsoon)  [[ V ]](comingsoon)
     * [C++](comingsoon)  [[ V ]](comingsoon)
