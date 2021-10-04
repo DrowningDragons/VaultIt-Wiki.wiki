@@ -6,6 +6,8 @@
 
 ***
 
+## What is GAS?
+You're going to hear this term a lot because it's the foundation that VaultIt is built on. It means "Gameplay Abilities System" and it handles the net prediction used for vaulting. You do not need to be familiar with GAS to use VaultIt.
 
 ## Am I using a Blueprint or C++ project?
 
