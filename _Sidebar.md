@@ -8,7 +8,7 @@
 * [Home](https://github.com/DrowningDragons/VaultIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Community-Requests)
-## Initial Pathways
+## Pathways for Initial Setup
 **_You only need one of these tutorials_**
 
 _It depends on your project setup or intentions_
