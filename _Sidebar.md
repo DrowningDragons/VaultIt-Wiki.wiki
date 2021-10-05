@@ -19,8 +19,8 @@ _Finish getting your project setup and checking everything over_
 
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](comingsoon)
- * [Animation Graph Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Graph-Setup) [[ V ]](comingsoon)
  * [Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Pawn-Setup) [[ V ]](comingsoon)
+ * [Animation Graph Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Graph-Setup) [[ V ]](comingsoon)
  * [AI Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/AI-Setup) [[ V ]](comingsoon)
  * [AI Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/AI-Setup) [[ V ]](comingsoon)
 ## Knowledge & Features
