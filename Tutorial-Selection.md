@@ -13,7 +13,7 @@ You're going to hear this term a lot because it's the foundation that VaultIt is
 
 _It depends on what your character inherits from - not whether your project has code or not._
 
-If your character ever inherits from a C++ class besides ACharacter, then you are using a C++ project.
+If your character ever inherits from a C++ class besides ACharacter, then you are using a C++ project. If you have a custom C++ AbilitySystemComponent, then you are using a C++ project.
 
 Otherwise for the sake of this tutorial, you are using a Blueprint project.
 
