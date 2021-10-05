@@ -13,7 +13,7 @@
 
 _It depends on your project setup or intentions_
 
-### [Character Tutorial Selection](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
+### [Character Tutorials](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
 ### [Pawn Tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
 ## Getting Setup
 _Finish getting your project setup and checking everything over_
