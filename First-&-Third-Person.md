@@ -16,4 +16,4 @@ If it is driven by the third person animation and you're in first person, you ne
 
 # Making vault play another montage on another mesh
 
-Template
+Use FP anim instance to TMap the corresponding animation and if it just started vaulting then play it and stop if it stops vaulting
