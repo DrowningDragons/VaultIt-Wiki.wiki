@@ -33,6 +33,10 @@ _Getting the most out of VaultIt_
  * [Preventing Vaulting](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Preventing-Vaulting) [[ V ]](comingsoon)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
  * [Network Settings & Testing](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Network-Settings-&-Testing) [[ V ]](comingsoon)
+## Hints
+_A way to get started on your own features_
+
+ * [Auto-Jump -> Auto-Vault](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Auto-Jump)
 ## Community User Tutorials
 _Tutorials contributed by community members_
 ## Troubleshooting
