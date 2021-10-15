@@ -1,6 +1,8 @@
 # This doesn't exist yet
 
-The Auto-Vault feature doesn't factor in jumping.
+The Auto-Vault feature doesn't factor in jumping
+
+There wont be a full tutorial for this as it is a system you need to design for yourself if you want it based on your own game's requirements
 
 Override ComputeShouldAutoVault
 
