@@ -1,12 +1,16 @@
 # This doesn't exist yet
 
+## These are just my notes for now
+
 The Auto-Vault feature doesn't factor in jumping
 
 There wont be a full tutorial for this as it is a system you need to design for yourself if you want it based on your own game's requirements
 
-Override ComputeShouldAutoVault
+Override `ComputeShouldAutoVault`
 
-If parent function is false, test if jump height + vault height could result in a vault (VIBlueprintFunctionLibrary has GetMaxHeightFromGround & GetMaxHeightFromGroundForPawn & GetMaxJumpHeightForCharacter & GetMaxJumpHeight)
+If parent function is false, test if jump height + vault height could result in a vault
+
+`VIBlueprintFunctionLibrary` has `GetMaxHeightFromGround` & `GetMaxHeightFromGroundForPawn` & `GetMaxJumpHeightForCharacter` & `GetMaxJumpHeight`
 
 If parent function is true, if you want you can test if he will make the jump and do that instead by looking at `case EVIJumpKeyPriority::JKP_SelectHighestPoint:` in `UVIPawnVaultComponent::Jump` to choose whether to vault or jump
 
