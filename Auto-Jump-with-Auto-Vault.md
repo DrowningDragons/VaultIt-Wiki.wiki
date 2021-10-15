@@ -6,7 +6,7 @@ There wont be a full tutorial for this as it is a system you need to design for 
 
 Override ComputeShouldAutoVault
 
-If parent function is false, test if jump height + vault height could result in a vault
+If parent function is false, test if jump height + vault height could result in a vault (VIBlueprintFunctionLibrary has GetMaxHeightFromGround and GetMaxHeightFromGroundForPawn)
 
 If parent function is true, if you want you can test if he will make the jump and do that instead by looking at `case EVIJumpKeyPriority::JKP_SelectHighestPoint:` in `UVIPawnVaultComponent::Jump` to choose whether to vault or jump
 
