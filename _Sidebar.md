@@ -11,6 +11,8 @@
 ## Pathways for Initial Setup
 **_You only need one of these tutorials_**
 
+**This is obsolete drafting**
+
 _It depends on your project setup or intentions_
 
 ### [Setup Tutorial Selection](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
@@ -18,6 +20,7 @@ _It depends on your project setup or intentions_
 _Finish getting your project setup and checking everything over_
 
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
+ * [MoveIt Integration](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](comingsoon)
  * [Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Pawn-Setup) [[ V ]](comingsoon)
  * [Animation Graph Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Graph-Setup) [[ V ]](comingsoon)
