@@ -36,7 +36,7 @@ _Getting the most out of VaultIt_
 ## Hints
 _A way to get started on your own features_
 
- * [Auto-Jump -> Auto-Vault](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Auto-Jump)
+ * [Auto-Jump with Auto-Vault](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Auto-Jump-with-Auto-Vault)
 ## Community User Tutorials
 _Tutorials contributed by community members_
 ## Troubleshooting
