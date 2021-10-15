@@ -18,4 +18,6 @@ See:
 
 If parent function is true, if you want you can test if he will make the jump and do that instead by looking at `case EVIJumpKeyPriority::JKP_SelectHighestPoint:` in `UVIPawnVaultComponent::Jump` to choose whether to vault or jump
 
+Alternatively, set `JumpKeyPriority` to `JKP_SelectHighestPoint`, call `Jump`, set `JumpKeyPriority` back to previous value to have it do the work for you
+
 `ComputeShouldAutoVault` has intentionally been left as not `const` so that jump can be called if false
