@@ -7,4 +7,4 @@ AdditionalHeight to compensate
 
 More blending to compensate for additionalheight
 
-Better animations
+Better animations that are suited for the level of change
