@@ -1,3 +1,5 @@
 # This doesn't exist yet
 
-Note: AutoVault needs either valid acceleration or be velocity based
+Enable AutoVault
+
+NavMesh based on vault height
