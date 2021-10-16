@@ -3,8 +3,9 @@
 
 Doesn't deal with on-going gravity orientation changes well and needs to compensate in a few ways
 
+Better animations that are suited for the level of change
+
 AdditionalHeight to compensate
 
-More blending to compensate for additionalheight
+More blending to compensate for AdditionalHeight 
 
-Better animations that are suited for the level of change
