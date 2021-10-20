@@ -2,7 +2,7 @@
 
 _**Tutorial Level: `Intermediate`**_
 
-_**Note:** You must complete this_
+_**Note:** Only need to do this if you want to have AI that vault_
 
 ***
 
