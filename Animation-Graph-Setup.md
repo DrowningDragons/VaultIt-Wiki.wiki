@@ -46,7 +46,7 @@ _Please do this in C++ if at all possible for reasons described above, but this 
 1. `Event Blueprint Initialize Animation` needs to cache your base character (see `ThirdPerson_AnimBP` for example)
 1. `Event Blueprint Update Animation` should simply copy/paste from `ThirdPerson_AnimBP` to your custom Anim BP
     * Then right click on grey variables and `Create Variable '<name>'`
-    * All variables should be left default (as they are when initially created)
+    * All variables should be left with default values (as they are when initially created; bools false, floats 0, etc)
 1. Fill FBIK array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
 
 ## Anim Graph Setup
