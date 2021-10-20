@@ -1,4 +1,5 @@
-# Doesn't exist yet
+# This doesn't exist yet
+## These are just my notes
 
 Covers use of clumsy to simulate and force poor networking conditions and see how they are handled
 
