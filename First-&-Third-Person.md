@@ -27,6 +27,8 @@ If it is driven by the third person animation and you're in first person, you ne
 
 Use FP anim instance to TMap the corresponding animation and if it just started vaulting then play it and stop if it stops vaulting
 
+TODO: Montage Link Map
+
 Optionally use blend settings from TP anim
 
 # Playing multiple synced animations when vaulting
