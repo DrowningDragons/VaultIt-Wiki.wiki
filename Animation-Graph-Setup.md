@@ -34,7 +34,7 @@ _**Continuing this tutorial is only necessary if you haven't retargeted the `Thi
 ## Event Graph Setup
 _Please do this in C++ if at all possible for reasons described above, but this example is done in blueprint for ease of access_
 
-_Note that if using `MIVIBridge` there is a C++ version of this setup available called `MIVIAnimInstanceTP` (for third person) and `MIVIAnimInstanceFP` (for first person) so if you reparent your Anim BP to use the corresponding AnimInstance then you can skip this section. These inherit from `MIAnimInstance`._
+_Note that if using `MIVIBridge` there is a C++ version of this setup available called `MIVIAnimInstance` (for third person) and `MIVIAnimInstanceFP` (for first person) so if you reparent your Anim BP to use the corresponding AnimInstance then you can skip this section. These inherit from `MIAnimInstance`._
 
 1. `Event Blueprint Initialize Animation` needs to cache your base character (see `ThirdPerson_AnimBP` for example)
 1. `Event Blueprint Update Animation` should simply copy/paste from `ThirdPerson_AnimBP` to your custom Anim BP
