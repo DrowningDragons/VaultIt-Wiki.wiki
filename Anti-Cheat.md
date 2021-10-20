@@ -20,4 +20,6 @@ Prevent hackers from vaulting to impossible places. Different levels of protecti
 
 # Expensive Anti-Cheat
 
+## Custom server trace settings
+
 # Custom Anti-Cheat
