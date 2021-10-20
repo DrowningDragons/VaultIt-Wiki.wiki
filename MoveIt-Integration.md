@@ -26,4 +26,4 @@ _**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
 To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 
 # Blueprints
-In the `MIVIBridge Content` Folder you can find multiple blueprints you can duplicate into your project to use as a starting point
+In the `MIVIBridge Content` folder you can find multiple blueprints you can duplicate into your project to use as a starting point
