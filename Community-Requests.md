@@ -1,5 +1,5 @@
 # Pending Community Requests
-* Does not exist
+* N/A
 
 # Completed Community Requests
-* Does not exist
+* N/A
