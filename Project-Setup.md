@@ -23,19 +23,22 @@ It is extremely advanced and C++ only, but if you want to learn, start [here](ht
 1. [Download the premade project here](doesntexistyet)
 1. Add `VaultIt!` to the Plugins folder
 
-This is essentially the ThirdPersonTemplate but with requirements for `VaultIt!` added as well as some blueprints ready for your use
+_This is essentially the ThirdPersonTemplate but with requirements for `VaultIt!` added as well as some blueprints ready for your use_
 
-You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile
+_You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile_
 
 ## Using MoveIt?
 
-Make sure to get the input file [from the MoveIt wiki!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
+Make sure to get the input file [from the MoveIt wiki!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki) before proceeding
 
 ## Add Vault Input
 
-By default assigned to 'V' key, however there is a setting to allow Jump to vault with auto-selection which is the default option so it is not actually required that you set one up at all
+How does vaulting occur in your game?
 
-However, for a proper product you will want to create an input for vault and use that instead of V, unless your game only vaults when pressing the Jump input
+* If you only vault when pressing the "Jump" key, then you don't need an input
+    * If using the premade project or duplicated the `VaultIt!` character blueprint then remove the `Vault` input or `V` key and associated functions
+* If there is any scenario where an independent vault key can be used, or is used, then you should add a `Vault` input to your inputs under Project Settings
+    * If using the premade project or duplicated the `VaultIt!` character then replace the `V` key input with your new `Vault` input
 
 ## Add GameplayTags
 
@@ -53,7 +56,7 @@ This is what you want, select the `Pathway` below that is most appropriate for y
 ### Pathway B
 * Otherwise follow these steps:
 1. (Toolbar) Edit -> Project Settings -> Project/GameplayTags
-1. Add the following:
+1. Add the following GameplayTags:
     * `Ability.Vault`
     * `State.Vaulting`
     * `State.VaultingRemoval`
