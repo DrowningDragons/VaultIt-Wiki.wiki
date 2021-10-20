@@ -28,6 +28,9 @@ _Getting the most out of VaultIt_
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
  * [Network Settings & Testing](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Network-Settings-&-Testing) [[ V ]](comingsoon)
  * [Performance & Optimization](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization) [[ V ]](comingsoon)
+## Extras
+_Additional Tutorials_
+
  * [Ninja Character (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Ninja-Character-Integration) [[ V ]](comingsoon)
 ## Hints
 _A way to get started on your own features_
