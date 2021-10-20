@@ -93,10 +93,11 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
     * It may not be using the property named AbilitySystemComponent
     * If coming from `Pathway A` it wont be using `UAbilitySystemComponent` but the class derived from it
     * You are looking for what I typed as `TEXT("ASC")`
-1. Remove everything from the `MyVICharacterAbilityBase` .cpp constructor and add:
+1. Remove everything, except the final line, from the `MyVICharacterAbilityBase` .cpp constructor and add:
     * `AbilitySystem = Cast<UVIAbilitySystemComponent>(GetAbilitySystemComponent());`
     * `AbilitySystemReplicationMode = (AbilitySystem ) ? AbilitySystem ->ReplicationMode : EGameplayEffectReplicationMode::Mixed;`
-    * `ensure(AbilitySystem);` (if this triggers, something has gone wrong in the "Pathway" part of the tutorial)
+    * The final line should be `AbilitySystemReplicationMode = (EVIGameplayEffectReplicationMode)(uint8)AbilitySystem->ReplicationMode;`
+        * If the editor crashes on this line, then something has gone wrong in the "Pathway" part of this tutorial likely resulting in the incorrect ASC being used (can optionally add null checking)
 1. Replace `Super(OI)` with the following, and replacing my class names with your own:
     * `Super(OI.SetDefaultSubobjectClass<UMyVIAbilitySystemComponent>(TEXT("ASC")))`
         * `UMyVIAbilitySystemComponent` is your custom ASC
