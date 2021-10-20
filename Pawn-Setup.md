@@ -6,7 +6,7 @@ _VaultIt! is fully modular but that doesn't change the fact `APawn` does not sup
 
 _You can discuss this [on the Discord server](https://discord.gg/rk3VRYv) with other members of the community_
 
-_If you are going to attempt this, I recommend creating a new plugin that has it's own MotionWarping module and own Pawn that extends `VaultIt` rather than modifying `VaultIt` itself_
+_If you are going to attempt this, I recommend creating a new plugin that has it's own Pawn and own MotionWarping module coded for that Pawn which extends `VaultIt` rather than modifying `VaultIt` itself_
 
 _**Developer support not available for this**_
 
