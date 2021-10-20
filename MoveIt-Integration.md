@@ -1,5 +1,5 @@
 # This doesn't exist
-## It is my thoughts for future reference
+## These are my notes
 
 _**Tutorial Level: `Beginner`**_
 
