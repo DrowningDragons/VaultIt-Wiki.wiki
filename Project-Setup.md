@@ -31,9 +31,10 @@ By default assigned to 'V' key, however there is a setting to allow Jump to vaul
 
 ## Add GameplayTags
 
-You can download [DefaultGameplayTags.ini from here] if you don't have anything setup already
+* You can download [DefaultGameplayTags.ini from here] if you don't have anything setup already
+    * Place it in your <ProjectName>\Config folder
 
-Otherwise follow these steps:
+* Otherwise follow these steps:
 1. (Toolbar) Edit -> Project Settings -> Project\GameplayTags
 1. Add the following:
     * `Ability.Vault`
