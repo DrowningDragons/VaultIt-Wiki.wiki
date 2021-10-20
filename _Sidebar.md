@@ -41,6 +41,7 @@ _A way to get started on your own features_
 _Tutorials contributed by community members_
 
 ## Troubleshooting
+ * [FAQ](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/FAQ)
  * [Known Issues & Bugs](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Known-Issues-&-Bugs)
 
 ***
