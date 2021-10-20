@@ -1,6 +1,12 @@
 # This doesn't exist yet
 ## These are just my notes
 
+_**Tutorial Level: `Very Advanced`**_
+
+_**Note:** Placeholder_
+
+***
+
 The Auto-Vault feature doesn't factor in jumping
 
 There wont be a full tutorial for this as it is a system you need to design for yourself if you want it based on your own game's requirements
