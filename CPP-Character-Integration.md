@@ -110,7 +110,7 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
 
 ## Pathway C (Use VaultIt's ASC)
 
-Because the custom character doesn't have an ASC at all, you don't need to do anything advanced like `Pathway A` or `Pathway B`
+The custom character doesn't have an ASC at all, so you don't need to do anything advanced like `Pathway A` or `Pathway B`
 
 Carry on!
 
