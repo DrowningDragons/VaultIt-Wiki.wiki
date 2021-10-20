@@ -5,7 +5,7 @@ _**Tutorial Level: `Beginner / Intermediate`**_
 
 _**Note:** Watch the video if you are a beginner_
 
-_This isn't just for using your own animations, it will teach you to modify existing animations and how to adjust Full-Body IK (FBIK)_
+_This isn't just for using your own animations, it will teach you to modify existing animations and how to adjust Full-Body IK (FBIK) and Motion Warping_
 
 ***
 
