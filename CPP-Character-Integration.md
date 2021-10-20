@@ -1,6 +1,10 @@
 # C++ Third-Party Character Class Integration
 # INCOMPLETE
 
+_**Tutorial Level: `Advanced`**_
+
+***
+
 ## Read First
 
 ### Are you using MoveIt?
@@ -11,7 +15,7 @@ _Only continue if there is an additional plugin you are integrating with, otherw
 
 _If continuing, then replace `VI` prefixes with `MIVI`_
 
-_**Warning**: This tutorial can not cover third-party integration with `MoveIt!` (only with `VaultIt!`); that can become very advanced because most plugins are simply not built to be extended (even though `MoveIt!` is)_
+_**Warning**: This tutorial can not cover third-party integration with `MoveIt!` (only with `VaultIt!`); MoveIt integration can become very advanced because most plugins are simply not built to be extended even though `MoveIt!` is built specifically for it_
 
 ### Who this tutorial is for
 
