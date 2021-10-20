@@ -1,3 +1,6 @@
+# This doesn't exist yet
+## These are just my notes
+
 _**Tutorial Level: `Beginner / Intermediate / Advanced`**_
 
 _**Note:** Difficulty depends on you and your goals/project_
@@ -5,8 +8,6 @@ _**Note:** Difficulty depends on you and your goals/project_
 _For most people this should be simple, it only gets difficult when you work with or design convoluted systems_
 
 ***
-
-# This doesn't exist yet, it is a template
 
 # There can only be one
 Vaulting is driven by root motion. Games that have first person generally have third person in the form of other players/characters.
