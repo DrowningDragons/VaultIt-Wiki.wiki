@@ -3,3 +3,5 @@
 Enable AutoVault
 
 NavMesh based on vault height
+
+Nav Link Proxy
