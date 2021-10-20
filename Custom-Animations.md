@@ -2,6 +2,12 @@
 
 Adding your own animations and how to set them up.
 
+* Vault Slot
+* Proper blend settings
+* Stop marker
+* Motion warping
+* FBIK
+
 And how to test them properly.
 
 * Slomo 0.2
