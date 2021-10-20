@@ -11,5 +11,10 @@ _**Note:** You must complete this_
     * Create a blueprint based on your C++ character class that has been properly setup previously, OR
     * Create a blueprint based on `VICharacter`, OR
     * Duplicate one of the existing blueprints from the `VaultIt Content` folder
+1. Make sure your skeletal mesh has LODs
+    * These are used for considerable performance gains by disabling cosmetic systems at a distance that do traces
+    * By default FBIK is not used above LOD level 2 - [Read more here](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization)
+        * LOD level 0, 1, 2 == 3 LOD levels
+    * UE4 has amazing skeletal mesh auto LOD tools; use them! (Read that link above)
 
 Make sure you have LODs, FBIK uses them to save on performance
