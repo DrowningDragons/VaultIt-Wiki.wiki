@@ -13,9 +13,13 @@ _**Tutorial Level: `Beginner`**_
 
 # Tutorial
 
-_If you are using `MIVIBridge` you must add both `VaultIt` and `MoveIt` plugins to your project, it does not include either and requires both_
-
-[You can download the plugin here](comingsoon)
+1. [Download the plugin here](comingsoon)
+    * There are precompiled binaries for 4.26 and 4.27, if using any UE5 branches you need to handle that yourself
+    * Make sure you get the correct binaries
+        * If using UE5 EA, you need 4.26
+        * If using UE5 Main, you need 4.27
+1. Add `MIVIBridge`, `VaultIt!`, and `MoveIt!` to your project and they will enable on next load.
+    * `MIVIBridge` can not provide `VaultIt!` or `MoveIt!` for you
 
 * If you aren't doing the tutorial [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration) then you should already have a character working with `MoveIt!` before proceeding
 * If you are doing the above tutorial, then you should have a character working with your custom class where `MoveIt!` is concerned after completing the above tutorial
