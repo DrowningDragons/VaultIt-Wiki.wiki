@@ -120,7 +120,7 @@ Carry on
     * You do not need to have separate `FVIAnimSet` or `FVITraceSettings` for Falling
     * You can add the `VaultComponent` and/or `MotionWarping` component in the Blueprint derived from `MyVICharacter` and override the corresponding interface functions there instead but it is NOT recommended (Blueprint virtual machine is simply slow, avoid it)
     * Everything else is mandatory and required to function
-1. Build and Test
+1. Build and open the editor
 
 # Part 4 (`BP_Character`)
 
