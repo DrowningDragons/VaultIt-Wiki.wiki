@@ -23,6 +23,7 @@ _Getting the most out of VaultIt_
  * [Custom Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Custom-Animations) [[ V ]](comingsoon)
  * [Vault Settings](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Settings) [[ V ]](comingsoon)
  * [Vault Direction](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Direction) [[ V ]](comingsoon)
+ * [State-Based Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/State-Based-Animations) [[ V ]](comingsoon)
  * [First & Third Person](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/First-&-Third-Person) [[ V ]](comingsoon)
  * [Preventing Vaulting](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Preventing-Vaulting) [[ V ]](comingsoon)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
