@@ -8,4 +8,4 @@ Zeroing speed etc for better blending
 
 Anim interface and implementation
 
-Control Rig and FBIK
+Control Rig and FBIK and LODs
