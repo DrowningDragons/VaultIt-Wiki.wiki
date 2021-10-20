@@ -31,7 +31,7 @@ By default assigned to 'V' key, however there is a setting to allow Jump to vaul
 
 ## Add GameplayTags
 
-You can download [DefaultGameplayTags.ini from here] if you don't have any setup already
+You can download [DefaultGameplayTags.ini from here] if you don't have anything setup already
 
 Otherwise follow these steps:
 1. (Toolbar) Edit -> Project Settings -> Project\GameplayTags
@@ -39,7 +39,7 @@ Otherwise follow these steps:
     * `Ability.Vault`
     * `State.Vaulting`
     * `State.VaultingRemoval`
-1. Enable FastReplication unless you have a reason not to (read the tooltip) - if in doubt, DO enable this
+1. Enable `FastReplication` unless you have a reason not to (read the tooltip) - if in doubt, DO enable this
 1. Add the following to `Commonly Replicated Tags`:
     * `State.Vaulting`
     * `State.VaultingRemoval`
