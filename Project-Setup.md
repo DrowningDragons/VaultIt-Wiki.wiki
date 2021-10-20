@@ -36,7 +36,7 @@ By default assigned to 'V' key, however there is a setting to allow Jump to vaul
 
 ## Add GameplayTags
 
-This is what you want, select the `Pathway` below that is most appropriate for your needs to achieve it
+This is what you want, select the `Pathway` below that is most appropriate for you to achieve it
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/ProjectSetup_GameplayTags.png)
 
