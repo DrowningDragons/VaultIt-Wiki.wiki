@@ -7,7 +7,7 @@ If you purchased vaulting animations they should always have root motion, it mak
 Definitely not supported, `VaultIt!` is entirely built around root motion and motion warping (which applies root motion)
 
 ## Does this work with Pawns?
-Not unless you're particularly skilled or I eventually add support
+Not unless you're particularly skilled or I eventually add support. VaultIt! is fully modular, but that doesn't mean Pawns can play root motion which is the required criteria UE doesn't come with
 
 ### Why not?
 Pawns do not support root motion, but a specific Pawn that can support root motion may be added in the future for AI purposes, however this is not guaranteed
