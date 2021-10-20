@@ -3,17 +3,17 @@
 
 ## Read First
 
-### MoveIt!
+### Are you using MoveIt?
 
 _If you are using `MoveIt!` then grab the `MIVIBridge` plugin [from here](https://comingsoon)_
 
-_If you are using `MIVIBridge` you must add both `VaultIt` and `MoveIt` to your project, it does not include either (they must be purchased, after all)_
+_If you are using `MIVIBridge` you must add both `VaultIt` and `MoveIt` plugins to your project, it does not include either and requires both_
 
 _Only continue if there is an additional plugin you are integrating with, otherwise the `MIVIBridge` plugin does all of this for you_
 
 _If continuing, then replace `VI` prefixes with `MIVI`_
 
-_**Warning**: This tutorial does NOT cover third-party integration with MoveIt, that is very advanced because most plugins are simply not built to be extended (even though MoveIt is) and up to you to take care of_
+_**Warning**: This tutorial can not cover third-party integration with `MoveIt!` (only with `VaultIt!`); that can become very advanced because most plugins are simply not built to be extended (even though `MoveIt!` is)_
 
 ### Who this tutorial is for
 
@@ -44,7 +44,9 @@ _This is a one time reminder that if using `MIVIBridge` the class name becomes `
 1. Make a new class (MyVICharacterBase.h and MyVICharacterBase.cpp), it can be empty or inherit from pretty much anything because you're going to replace all the content anyway
 1. Copy all of the code from `VICharacterBase` into the .h and .cpp files and rename (don't refactor) `AVICharacterBase` to `AMyVICharacterBase` by doing a search/replace in the current document `VICharacterBase` -> `MyVICharacterBase` for both the .h and .cpp
     * Omitting the `A` prefix means it will get the generated include also
-1. Replace `VAULTIT_API` with `<PROJECTNAME>_API`
+1. Replace `VAULTIT_API` with `<YOURPROJECTNAME>_API`
+1. Replace `public ACharacter` with `public AMyCustomCharacter` (using your actual custom character's class name)
+    * Remove `#include "GameFramework/Character.h"` and replace it with the include for your custom character
 1. Build and Test.
 
 ### Build Succeeded
@@ -57,7 +59,7 @@ If you get stuck then [join the Discord and ask for help](https://discord.gg/rk3
 
 ## Part 2 (`MyVICharacterAbilityBase`)
 
-_Note: `ASC` = `AbilitySystemComponent`_
+_Terminology: `ASC` == `AbilitySystemComponent`_
 
 This is the part where we provide the `UVIAbilitySystemComponent` as well as a helpful feature (changing replication mode in blueprint, allowing you to set AI replication mode to `Minimal` instead of `Mixed`)
 
@@ -70,7 +72,8 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
 ### Pathway A (Extending custom ASC)
 
 1. Double check you are using the correct Pathway! This is vital
-1. Extend the 
+1. Create `MyVIAbilitySystemComponent`, it does not matter what it inherits from because you will replace it as with `Part 1`
+1. 
 
 ### Pathway B (Replacing ASC with VaultIt's)
 
