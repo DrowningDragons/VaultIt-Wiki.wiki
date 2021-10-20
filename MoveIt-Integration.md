@@ -1,5 +1,7 @@
 _**Tutorial Level: `Beginner`**_
 
+_**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
+
 ***
 
 # What is MoveIt?
