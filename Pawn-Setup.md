@@ -8,7 +8,7 @@ _You can discuss this [on the Discord server](https://discord.gg/rk3VRYv) with o
 
 _If you are going to attempt this, I recommend creating a new plugin that has it's own MotionWarping module and own Pawn that extends `VaultIt` rather than modifying `VaultIt` itself_
 
-_**You are on your own for the most part**_
+_**Developer support not available for this**_
 
 ***
 
