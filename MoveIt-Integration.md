@@ -1,4 +1,4 @@
 # This doesn't exist
 ## It is my thoughts for future reference
 
-MoveIt bridge plugin
+_If you are using `MIVIBridge` you must add both `VaultIt` and `MoveIt` plugins to your project, it does not include either and requires both_
