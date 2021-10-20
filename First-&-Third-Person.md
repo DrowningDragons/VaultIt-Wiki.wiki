@@ -1,6 +1,6 @@
-_**Tutorial Level: `Beginner / Up to you`**_
+_**Tutorial Level: `Beginner / Intermediate / Advanced`**_
 
-_**Note:** Difficulty depends on you and your goals_
+_**Note:** Difficulty depends on you and your goals/project_
 
 _For most people this should be simple, it only gets difficult when you work with or design convoluted systems_
 
