@@ -24,4 +24,4 @@ _**Tutorial Level: `Beginner`**_
 * If you aren't doing the tutorial [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration) then you should already have a character working with `MoveIt!` before proceeding
 * If you are doing the above tutorial, then you should have a character working with your custom class where `MoveIt!` is concerned after completing the above tutorial
 
-To get `MoveIt!` setup [check out the wiki](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
+To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
