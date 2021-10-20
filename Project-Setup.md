@@ -31,8 +31,6 @@ _This is essentially the Third Person Template but with `VaultIt!` added as well
 
 _If using MoveIt or another plugin based C++ character, delete the blueprints from the project_
 
-_You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile, but there is no need for you to do so after the next section_
-
 ## Using MoveIt?
 
 Make sure to get the input file [from the MoveIt wiki!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki) before proceeding
@@ -47,6 +45,8 @@ How does vaulting occur in your game?
     * If using the premade project or duplicated the `VaultIt!` character then replace the `V` key input with your new `Vault` input
 
 ## Add GameplayTags
+
+_If using the premade project, this has been done for you_
 
 This is what you want, select the `Pathway` below that is most appropriate for you to achieve it
 
@@ -73,12 +73,17 @@ This is what you want, select the `Pathway` below that is most appropriate for y
 
 # Asset Manager
 
+_If using the premade project, this has been done for you_
+
 If you are not using any other GAS based plugin, you will need to assign `VIAssetManager`:
 1. Open (Toolbar) Edit -> Project Settings -> Engine/General Settings
 1. Click the dropdown arrow under `Default classes` Category
 1. Assign `VIAssetManager` to `Asset Manager Class`
 
 # Collision Setup
+
+_If using the premade project, this has been done for you_
+
 `VaultIt!` requires the following profile to be created:
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/ProjectSetup_CollisionProfile.png)
