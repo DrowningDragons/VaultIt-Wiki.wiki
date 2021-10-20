@@ -2,9 +2,7 @@ _**Tutorial Level: `Beginner`**_
 
 _**Note:** You must complete this_
 
-***
-
-_Put plugin in project not engine, so you can choose when to apply updates especially for projects that are on hold_
+_Put plugin in the project, not just engine, so you can choose when to apply updates especially for projects that are on hold_
 
 ***
 
@@ -16,7 +14,13 @@ It means `Gameplay Abilities System` and it handles the net prediction used for 
 # Do I need to know GAS?
 **No** - you do not
 
-_But if you want to learn it, know that GAS is extremely advanced and C++ only, you can start [here](https://github.com/tranek/GASDocumentation) and then work your way through to [here](https://github.com/tranek/GASShooter) and ask questions on [Unreal Slackers `#gameplay-ability-system`](https://discord.gg/unreal-slackers)_
+***
+
+_But if you want to learn it:_
+* _GAS is extremely advanced and C++ only_
+* _You can start [here](https://github.com/tranek/GASDocumentation)_
+* _Then work your way through to [here](https://github.com/tranek/GASShooter)_
+* _Ask questions on [Unreal Slackers `#gameplay-ability-system`](https://discord.gg/unreal-slackers)_
 
 # Is it a new project?
 
@@ -25,9 +29,9 @@ _But if you want to learn it, know that GAS is extremely advanced and C++ only, 
 
 _This is essentially the Third Person Template but with `VaultIt!` added as well as some blueprints ready for your use_
 
-_You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile_
-
 _If using MoveIt or another plugin based C++ character, delete the blueprints from the project_
+
+_You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile, but there is no need for you to do so_
 
 ## Using MoveIt?
 
