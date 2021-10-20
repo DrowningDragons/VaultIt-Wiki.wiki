@@ -4,6 +4,8 @@
 
 Caching Pawn
 
+Vault Slot
+
 Zeroing speed etc for better blending
 
 Anim interface and implementation
