@@ -3,7 +3,7 @@
 
 _**Tutorial Level: `Very Advanced`**_
 
-_**Note:** Placeholder_
+_**Note:** Developer support is not available for this_
 
 ***
 
