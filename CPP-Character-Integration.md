@@ -5,9 +5,7 @@
 
 ### Are you using MoveIt?
 
-_If you are using `MoveIt!` then grab the `MIVIBridge` plugin [from here](https://comingsoon)_
-
-_If you are using `MIVIBridge` you must add both `VaultIt` and `MoveIt` plugins to your project, it does not include either and requires both_
+_If you are using `MoveIt!` then [do this tutorial first](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)_
 
 _Only continue if there is an additional plugin you are integrating with, otherwise the `MIVIBridge` plugin does all of this for you_
 
