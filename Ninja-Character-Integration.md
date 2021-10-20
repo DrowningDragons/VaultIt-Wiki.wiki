@@ -1,5 +1,5 @@
 # This doesn't exist yet
-## Draft for my notes
+## These are just my notes
 
 Doesn't deal with on-going gravity orientation changes well and needs to compensate in a few ways, likely because it's not tracing the future orientation
 
