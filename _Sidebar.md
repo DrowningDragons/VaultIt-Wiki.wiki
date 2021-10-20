@@ -8,7 +8,7 @@
 * [Home](https://github.com/DrowningDragons/VaultIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Community-Requests)
-## Getting Setup
+## Core Setup
 _Get your project setup for VaultIt!_
 
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
