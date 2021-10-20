@@ -4,7 +4,7 @@ _**Notes:** I may do this myself eventually for AI only but it is not a guarante
 
 _VaultIt! is fully modular but that doesn't change the fact `APawn` does not support Root Motion_
 
-_You can discuss this [on the Discord server](https://discord.gg/rk3VRYv) with other members of the community but there is no developer support for this_
+_You can discuss this [on the Discord server](https://discord.gg/rk3VRYv) with other members of the community_
 
 _If you are going to attempt this, I recommend creating a new plugin that has it's own MotionWarping module and own Pawn that extends `VaultIt` rather than modifying `VaultIt` itself_
 
