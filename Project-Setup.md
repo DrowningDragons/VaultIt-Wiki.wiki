@@ -57,7 +57,7 @@ This is what you want, select the `Pathway` below that is most appropriate for y
 
 ### Pathway B
 * Otherwise follow these steps:
-1. (Toolbar) Edit -> Project Settings -> Project/GameplayTags
+1. Open (Toolbar) Edit -> Project Settings -> Project/GameplayTags
 1. Add the following GameplayTags:
     * `Ability.Vault`
     * `State.Vaulting`
@@ -66,3 +66,17 @@ This is what you want, select the `Pathway` below that is most appropriate for y
 1. Add the following to `Commonly Replicated Tags`:
     * `State.Vaulting`
     * `State.VaultingRemoval`
+
+# Asset Manager
+
+If you are not using any other GAS based plugin, you will need to assign `VIAssetManager`:
+1. Open (Toolbar) Edit -> Project Settings -> Engine/General Settings
+1. Click the dropdown arrow under `Default classes` Category
+1. Assign `VIAssetManager` to `Asset Manager Class`
+
+# Collision Setup
+`VaultIt!` requires the following profile to be created:
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/ProjectSetup_CollisionProfile.png)
+
+![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/ProjectSetup_CollisionProfile.png)
