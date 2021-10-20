@@ -14,5 +14,6 @@ _**Note:** You must complete this_
 1. Make sure your skeletal mesh has LODs
     * These are used for considerable performance gains by disabling cosmetic systems at a distance that do traces
     * By default FBIK is not used above LOD level 2
-        * UE4 has amazing skeletal mesh auto LOD tools; use them! [As above](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization)
+        * [Learn about LODs with VaultIt! here](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization)
+        * UE4 has amazing skeletal mesh auto LOD tools; use them!
         * LOD `0`, `1`, `2` == 3 LODs is what `VaultIt!` expects by default, but you can of course change it (in either direction)
