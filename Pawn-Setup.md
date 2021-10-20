@@ -2,7 +2,7 @@ _**Difficulty Level: `Extremely Advanced and maybe Impossible`**_
 
 _**Notes:** I may do this myself eventually but it is not a guarantee_
 
-_VaultIt! is fully modular but that doesn't change the fact Pawn's do not support Root Motion_
+_VaultIt! is fully modular but that doesn't change the fact `APawn` does not support Root Motion_
 
 _You can discuss this [on the Discord server](https://discord.gg/rk3VRYv) with other members of the community but there is no developer support for this_
 
