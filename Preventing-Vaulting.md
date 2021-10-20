@@ -1,8 +1,8 @@
-_**Tutorial Level: `Beginner / Intermediate`**_
+_**Tutorial Level: `Beginner / Intermediate / Advanced`**_
 
 _**Note:** Difficulty depends on you and your goals/project_
 
-_For most people this should be simple, if it becomes difficult you are probably doing something unnecessary_
+_For most people this should be simple, if it becomes difficult you are probably doing something unnecessary or working with GAS directly_
 
 ***
 
