@@ -1,6 +1,6 @@
 _**Tutorial Level: `Beginner / Intermediate`**_
 
-_**Notes:** Watch the video if you are a beginner_
+_**Note:** Watch the video if you are a beginner_
 
 ***
 
