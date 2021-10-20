@@ -1,5 +1,4 @@
 # C++ Third-Party Character Class Integration
-# INCOMPLETE
 
 _**Tutorial Level: `Advanced`**_
 
@@ -7,9 +6,9 @@ _**Notes:** C++ Only_
 
 ***
 
-## Read First
+# Read First
 
-### Are you using MoveIt?
+## Are you using MoveIt?
 
 _If you are using `MoveIt!` then [do this tutorial first](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)_
 
@@ -19,7 +18,7 @@ _If continuing, then replace `VI` prefixes with `MIVI`_
 
 _**Warning**: This tutorial can not cover third-party integration with `MoveIt!` (only with `VaultIt!`); MoveIt integration can become very advanced because most plugins are simply not built to be extended even though `MoveIt!` is built specifically for it_
 
-### Who this tutorial is for
+## Who this tutorial is for
 
 _If you have a plugin that gives you a character in C++ already, that you want to provide VaultIt functionality to, then this tutorial is for you_
 
@@ -27,11 +26,11 @@ _You can not do this in Blueprint, it is only accessible via C++_
 
 _You will need to know how to extend classes in C++ at minimum and build your project, if you are unable to do this and unwilling to learn first then you will be unable to integrate pre-existing characters_
 
-### Class names
+## Class names
 
 _Class names are provided as an example using UE convention, you can use your own_
 
-### Potential integration issues
+## Potential integration issues
 
 _This tutorial cannot factor in any unique edge cases for your plugin/character - not without the formation of psychic powers ;)_
 
@@ -39,7 +38,7 @@ _If you get stuck, the `#vaultit-integration` [Discord channel](https://discord.
 
 ***
 
-## Part 1 (`MyVICharacterBase`)
+# Part 1 (`MyVICharacterBase`)
 
 _This is a one time reminder that if using `MIVIBridge` the class name becomes `AMyMIVICharacterBase` extending from `AMIVICharacterBase`_
 
@@ -55,15 +54,15 @@ _This is a one time reminder that if using `MIVIBridge` the class name becomes `
     * Remove `#include "GameFramework/Character.h"` and replace it with the include for your custom character
 1. Build and Test
 
-### Build Succeeded
+## Build Succeeded
 
 You now have an abstract shell that can provide a base for the next steps
 
-### Build Failed
+## Build Failed
 
 If you get stuck then [join the Discord and ask for help](https://discord.gg/rk3VRYv)
 
-## Part 2 (`MyVICharacterAbilityBase`)
+# Part 2 (`MyVICharacterAbilityBase`)
 
 _Terminology: `ASC` == `AbilitySystemComponent`_
 
@@ -75,9 +74,9 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
     * `Pathway B`: The character class you're inheriting from already has an ASC (it uses `UAbilitySystemComponent`)
     * `Pathway C`: The character class you're inheriting from does not have an ASC
 
-### Pathway A (Extending custom ASC)
+## Pathway A (Extending custom ASC)
 
-#### Creating Custom ASC
+### Creating Custom ASC
 
 1. Create `MyVIAbilitySystemComponent`, it does not matter what it inherits from because you will replace it similar to the character in `Part 1`
 1. Copy the .h and .cpp from `UVIAbilitySystemComponent` to your `MyVIAbilitySystemComponent`
@@ -87,7 +86,7 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
     * Remove `#include "AbilitySystemComponent.h"` and replace it with the include for your custom ASC
 1. Proceed to `Pathway B`
 
-### Pathway B (Replacing ASC with VaultIt's)
+## Pathway B (Replacing ASC with VaultIt's)
 
 1. Remove `, public IAbilitySystemInterface` from your `MyVICharacterAbilityBase` since your custom character will already have this prior
 1. Look at the .cpp for your custom character where it creates it's ASC, it will be in the constructor and look like `AbilitySystemComponent = CreateDefaultSubobject<UAbilitySystemComponent>(TEXT("ASC"))`
@@ -108,10 +107,16 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
 1. Build and Test
     * If it failed with an error about the property name `AbilitySystem` then rename it to `VIAbilitySystem` because it means your custom character is already using that property name
 
-### Pathway C (Use VaultIt's ASC)
+## Pathway C (Use VaultIt's ASC)
 
-Because your custom character doesn't have an ASC at all, you don't need to do anything advanced like `Pathway A` or `Pathway B`; carry on
+Because your custom character doesn't have an ASC at all, you don't need to do anything advanced like `Pathway A` or `Pathway B`
 
-## Part 2 Continued
+Carry on
 
-You now have
+# Part 3 (`MyVICharacter`)
+
+1. Create a character derived from `MyVICharacterAbilityBase`
+1. Look at `AVICharacter` to see the minimum you need to add to get a functional character
+    * You do not need to have separate `FVIAnimSet` or `FVITraceSettings` for Falling
+    * You can add the `VaultComponent` and/or `MotionWarping` component in the Blueprint derived from `MyVICharacter` and override the corresponding interface functions there instead but it is NOT recommended (Blueprint virtual machine is simply slow, avoid it)
+    * Everything else is mandatory and required to function
