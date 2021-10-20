@@ -8,16 +8,8 @@
 * [Home](https://github.com/DrowningDragons/VaultIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Community-Requests)
-## Pathways for Initial Setup
-**_You only need one of these tutorials_**
-
-**This is obsolete drafting**
-
-_It depends on your project setup or intentions_
-
-### [Setup Tutorial Selection](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/tutorial-selection)
 ## Getting Setup
-_Finish getting your project setup and checking everything over_
+_Get your project setup for VaultIt!_
 
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
  * [MoveIt Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)
