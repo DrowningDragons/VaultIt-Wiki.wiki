@@ -9,7 +9,8 @@ _**Tutorial Level: `Intermediate`**_
 
 AutoVault
 
-LODs
+* LODs
+  * AutoLOD
 
 AntiCheat
 
