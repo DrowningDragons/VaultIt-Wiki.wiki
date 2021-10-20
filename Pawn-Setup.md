@@ -1,6 +1,6 @@
 _**Difficulty Level: `Extremely Advanced and maybe Impossible`**_
 
-_**Notes:** I may do this myself eventually but it is not a guarantee_
+_**Notes:** I may do this myself eventually for AI only but it is not a guarantee_
 
 _VaultIt! is fully modular but that doesn't change the fact `APawn` does not support Root Motion_
 
