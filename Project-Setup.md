@@ -1,5 +1,3 @@
-# This doesn't exist yet
-
 _**Tutorial Level: `Beginner`**_
 
 _**Note:** You must complete this_
