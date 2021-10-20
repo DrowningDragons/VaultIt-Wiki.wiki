@@ -31,7 +31,7 @@ The provided Anim BP is from the Third Person Template with the following change
 
 _**Continuing this tutorial is only necessary if you are adding to pre-existing Anim BP or want to create it from scratch to familiarize yourself**_
 
-Note that the instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task
+Note that the `Anim Graph Setup` instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task, however there is a C++ version of the `Event Graph Setup` available called `MIVIAnimInstanceTP` (for third person) and `MIVIAnimInstanceFP` (for first person) so if you reparent your Anim BP to use the corresponding AnimInstance then you can skip that step. These inherit from `MIAnimInstance`.
 
 ## Event Graph Setup
 _Please do this in C++ if at all possible for reasons described above, but this example is done in blueprint for ease of access_
