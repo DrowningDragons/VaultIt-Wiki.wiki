@@ -7,12 +7,6 @@ _**Note:** You must complete this, watch the video the first time or you may str
 
 ***
 
-Change to auto fade out
-
-Vault Slot
-
-Zeroing speed etc for better blending
-
 Anim interface and implementation
 
 Control Rig and FBIK and LODs
