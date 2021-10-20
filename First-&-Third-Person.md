@@ -1,3 +1,11 @@
+_**Tutorial Level: `Beginner / Up to you`**_
+
+_**Note:** Difficulty depends on you and your goals_
+
+_For most people this should be simple, it only gets difficult when you work with or design convoluted systems_
+
+***
+
 # This doesn't exist yet, it is a template
 
 # There can only be one
