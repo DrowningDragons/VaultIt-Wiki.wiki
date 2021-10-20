@@ -24,3 +24,6 @@ _**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
 * If you are doing the above tutorial, then you should have a character working with your custom class where `MoveIt!` is concerned after completing the above tutorial
 
 To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
+
+# Blueprints
+In the `MIVIBridge Content` Folder you can find multiple blueprints you can duplicate to use as a starting point
