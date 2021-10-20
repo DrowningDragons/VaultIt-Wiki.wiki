@@ -15,6 +15,7 @@ _If you want expensive anti-cheat with a large player count it may not be wise o
 Prevent hackers from vaulting to impossible places. Different levels of protection with differing overhead/expense/computation.
 
 # CanVault()
+Always called by both local client and server
 
 # Cheap Anti-Cheat
 
