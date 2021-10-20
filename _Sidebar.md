@@ -15,10 +15,8 @@ _Prerequisite setup for VaultIt!_
  * [MoveIt Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)
  * [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](comingsoon)
- * [Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Pawn-Setup) [[ V ]](comingsoon)
  * [Animation Graph Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Graph-Setup) [[ V ]](comingsoon)
  * [AI Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/AI-Character-Setup) [[ V ]](comingsoon)
- * [AI Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/AI-Pawn-Setup) [[ V ]](comingsoon)
 ## Knowledge & Features
 _Getting the most out of VaultIt_
 
@@ -34,8 +32,10 @@ _Getting the most out of VaultIt_
 _A way to get started on your own features_
 
  * [Auto-Jump with Auto-Vault](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Auto-Jump-with-Auto-Vault)
+ * [Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Pawn-Setup)
 ## Community User Tutorials
 _Tutorials contributed by community members_
+
 ## Troubleshooting
  * [Known Issues & Bugs](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Known-Issues-&-Bugs)
 
