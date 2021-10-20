@@ -1,5 +1,11 @@
 # This doesn't exist yet
 
+_**Tutorial Level: `Intermediate`**_
+
+_**Note:** You must complete this_
+
+***
+
 Enable AutoVault
 
 NavMesh based on vault height
