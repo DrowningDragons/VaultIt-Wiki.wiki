@@ -1,10 +1,11 @@
+# This doesn't exist yet
+## These are just my notes
+
 _**Tutorial Level: `Beginner / Intermediate`**_
 
 _**Note:** Watch the video if you are a beginner_
 
 ***
-
-# This doesn't exist yet
 
 Adding your own animations and how to set them up.
 
