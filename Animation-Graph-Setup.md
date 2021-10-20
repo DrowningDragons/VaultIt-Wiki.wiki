@@ -44,7 +44,10 @@ Note that the instructions below apply even if using `MIVIBridge` because both b
 _Please do this in C++ if at all possible for reasons described above, but this example is done in blueprint for ease of access_
 
 1. `Event Blueprint Initialize Animation` needs to cache your base character (see `ThirdPerson_AnimBP` for example)
-1. 
+1. `Event Blueprint Update Animation` should simply copy/paste from `ThirdPerson_AnimBP` to your custom Anim BP
+    * Then right click on grey variables and `Create Variable '<name>'`
+    * All variables should be left default (as they are when initially created)
+1. Fill FBIK array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
 
 ## Anim Graph Setup
 
