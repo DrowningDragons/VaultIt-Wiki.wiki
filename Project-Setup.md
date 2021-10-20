@@ -27,6 +27,8 @@ _This is essentially the Third Person Template but with `VaultIt!` added as well
 
 _You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile_
 
+_The premade project is not appropriate if using MoveIt_
+
 ## Using MoveIt?
 
 Make sure to get the input file [from the MoveIt wiki!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki) before proceeding
