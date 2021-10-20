@@ -29,12 +29,12 @@ The provided Anim BP is from the Third Person Template with the following change
     * Most logic is FBIK handling
 * When Vaulting, better blending is obtained by setting `Speed` to 0 and `Is in Air?` to false
 
-_**Continuing this tutorial is only necessary if you are adding to pre-existing Anim BP or want to create it from scratch to familiarize yourself**_
-
-Note that the `Anim Graph Setup` instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task, however there is a C++ version of the `Event Graph Setup` available called `MIVIAnimInstanceTP` (for third person) and `MIVIAnimInstanceFP` (for first person) so if you reparent your Anim BP to use the corresponding AnimInstance then you can skip that step. These inherit from `MIAnimInstance`.
+_**Continuing this tutorial is only necessary if you haven't retargeted the `ThirdPerson_AnimBP` or want to familiarize yourself**_
 
 ## Event Graph Setup
 _Please do this in C++ if at all possible for reasons described above, but this example is done in blueprint for ease of access_
+
+_Note that if using `MIVIBridge` there is a C++ version of this setup available called `MIVIAnimInstanceTP` (for third person) and `MIVIAnimInstanceFP` (for first person) so if you reparent your Anim BP to use the corresponding AnimInstance then you can skip this section. These inherit from `MIAnimInstance`._
 
 1. `Event Blueprint Initialize Animation` needs to cache your base character (see `ThirdPerson_AnimBP` for example)
 1. `Event Blueprint Update Animation` should simply copy/paste from `ThirdPerson_AnimBP` to your custom Anim BP
@@ -43,6 +43,7 @@ _Please do this in C++ if at all possible for reasons described above, but this 
 1. Fill FBIK array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
 
 ## Anim Graph Setup
+_These instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task_
 
 1. Add `Slot "Vault"` just before `Output Pose` and cache it as `Vault Cache`
 1. Open the `ThirdPerson_AnimBP` from `VaultIt Content/Anims`
