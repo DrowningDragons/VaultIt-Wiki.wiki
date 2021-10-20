@@ -1,6 +1,12 @@
 # This doesn't exist yet
 ## These are just my notes
 
+_**Tutorial Level: `Intermediate`**_
+
+_**Note:** Difficulty depends on how far you go_
+
+***
+
 Covers use of clumsy to simulate and force poor networking conditions and see how they are handled
 
 `p.netshowcorrections 1`
