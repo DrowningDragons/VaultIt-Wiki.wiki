@@ -42,20 +42,22 @@ _This is a one time reminder that if using `MIVIBridge` the class name becomes `
 1. In your `<ProjectName>.Build.cs` add `"VaultIt"` and `"VIMotionWarping"` to your `PublicDependencyModuleNames`. You will also need to add your C++ plugin with the custom character class to this
     * If using MoveIt, download the `MIVIBridge` plugin [found here](https://comingsoon) and add `"MIVIBridge"` to the `PublicDependencyModuleNames` also
 1. Make a new class (MyVICharacterBase.h and MyVICharacterBase.cpp), it can be empty or inherit from pretty much anything because you're going to replace all the content anyway
-1. Copy all of the code from `VICharacterBase` into the .h and .cpp files and rename (don't refactor) `AVICharacterBase` to `AMyVICharacterBase` by doing a search/replace in the current document `VICharacterBase` -> `MyVICharacterBase` for both the .h and .cpp
+1. Copy the .h and .cpp from `VICharacterBase` to your `MyVICharacterBase`
+1. Rename (don't refactor) `AVICharacterBase` to `AMyVICharacterBase` by doing a search/replace in the current document `VICharacterBase` -> `MyVICharacterBase` for both the .h and .cpp
     * Omitting the `A` prefix means it will get the generated include also
+    * Ensure .cpp has correct include for the .h
 1. Replace `VAULTIT_API` with `<YOURPROJECTNAME>_API`
 1. Replace `public ACharacter` with `public AMyCustomCharacter` (using your actual custom character's class name)
     * Remove `#include "GameFramework/Character.h"` and replace it with the include for your custom character
-1. Build and Test.
+1. Build and Test
 
 ### Build Succeeded
 
-You now have an abstract shell that can either be a blueprint base for non-performant vaulting, or better yet, a C++ base to continue implementing to get performant vaulting.
+You now have an abstract shell that can provide a base for the next steps
 
 ### Build Failed
 
-If you get stuck then [join the Discord and ask for help](https://discord.gg/rk3VRYv).
+If you get stuck then [join the Discord and ask for help](https://discord.gg/rk3VRYv)
 
 ## Part 2 (`MyVICharacterAbilityBase`)
 
@@ -63,20 +65,49 @@ _Terminology: `ASC` == `AbilitySystemComponent`_
 
 This is the part where we provide the `UVIAbilitySystemComponent` as well as a helpful feature (changing replication mode in blueprint, allowing you to set AI replication mode to `Minimal` instead of `Mixed`)
 
-1. Create `MyVICharacterAbilityBase` inheriting from `MyVICharacterBase`
+1. Do as you did for `Part 1` except copying from `VICharacterAbilityBase` to `MyVICharacterAbilityBase`
 1. Select your Pathway:
-    * `Pathway A`: The character class you're inheriting from has a custom ASC (it uses one that extends `UAbilitySystemComponent`)
+    * `Pathway A`: The character class you're inheriting from has a custom ASC (it uses one that extends `UAbilitySystemComponent` eg. `AMyCustomAbilitySystemComponent`)
     * `Pathway B`: The character class you're inheriting from already has an ASC (it uses `UAbilitySystemComponent`)
     * `Pathway C`: The character class you're inheriting from does not have an ASC
 
 ### Pathway A (Extending custom ASC)
 
-1. Double check you are using the correct Pathway! This is vital
-1. Create `MyVIAbilitySystemComponent`, it does not matter what it inherits from because you will replace it as with `Part 1`
-1. 
+#### Creating Custom ASC
+
+1. Create `MyVIAbilitySystemComponent`, it does not matter what it inherits from because you will replace it similar to the character in `Part 1`
+1. Copy the .h and .cpp from `UVIAbilitySystemComponent` to your `MyVIAbilitySystemComponent`
+1. Rename (don't refactor) `UVIAbilitySystemComponent` to `UMyVIAbilitySystemComponent` by doing a search/replace in the current document `VIAbilitySystemComponent` -> `MyVIAbilitySystemComponent` for both the .h and .cpp
+1. Replace `VAULTIT_API` with `<YOURPROJECTNAME>_API`
+1. Replace `public UAbilitySystemComponent` with `public AMyCustomAbilitySystemComponent` (using your actual custom ASC's class name)
+    * Remove `#include "AbilitySystemComponent.h"` and replace it with the include for your custom ASC
+1. Proceed to `Pathway B`
 
 ### Pathway B (Replacing ASC with VaultIt's)
 
-1. Double check you are using the correct Pathway! This is vital
+1. Remove `, public IAbilitySystemInterface` from your `MyVICharacterAbilityBase` since your custom character will already have this prior
+1. Look at the .cpp for your custom character where it creates it's ASC, it will be in the constructor and look like `AbilitySystemComponent = CreateDefaultSubobject<UAbilitySystemComponent>(TEXT("ASC"))`
+    * It may not be using the property named AbilitySystemComponent
+    * If coming from `Pathway A` it wont be using `UAbilitySystemComponent` but the class derived from it
+    * You are looking for what I typed as `TEXT("ASC")`
+1. Remove everything from the `MyVICharacterAbilityBase` .cpp constructor and add:
+    * `AbilitySystem = Cast<UVIAbilitySystemComponent>(GetAbilitySystemComponent());`
+    * `AbilitySystemReplicationMode = (AbilitySystem ) ? AbilitySystem ->ReplicationMode : EGameplayEffectReplicationMode::Mixed;`
+    * `ensure(AbilitySystem);` (if this triggers, something has gone wrong in the "Pathway" part of the tutorial)
+1. Replace `Super(OI)` with the following, and replacing my class names with your own:
+    * `Super(OI.SetDefaultSubobjectClass<UMyVIAbilitySystemComponent>(TEXT("ASC")))`
+        * `UMyVIAbilitySystemComponent` is your custom ASC
+        * `TEXT("ASC"))` is what we searched for in the previous step (we need to use the same name so it knows what component we're replacing)
+        * This is the code that actually changes what ASC is being used
+1. Change `GetAbilitySystemComponent()` definition from `return AbilitySystem;` to: `return (AbilitySystem != nullptr) ? AbilitySystem : Super::GetAbilitySystemComponent()`;
+    * This ensures the constructor's Cast actually succeeds by casting the super class' ASC instead of a nullptr
+1. Build and Test
+    * If it failed with an error about the property name `AbilitySystem` then rename it to `VIAbilitySystem` because it means your custom character is already using that property name
 
-### Pathway C (Adding VaultIt ASC to your character)
+### Pathway C (Use VaultIt's ASC)
+
+Because your custom character doesn't have an ASC at all, you don't need to do anything advanced like `Pathway A` or `Pathway B`; carry on
+
+## Part 2 Continued
+
+You now have
