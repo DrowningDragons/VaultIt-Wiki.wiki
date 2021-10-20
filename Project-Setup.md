@@ -27,7 +27,7 @@ _This is essentially the Third Person Template but with `VaultIt!` added as well
 
 _You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile_
 
-_If using MoveIt, delete the blueprints in the project_
+_If using MoveIt or another C++ character, delete the blueprints from the project_
 
 ## Using MoveIt?
 
