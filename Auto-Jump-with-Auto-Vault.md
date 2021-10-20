@@ -1,6 +1,5 @@
 # This doesn't exist yet
-
-## These are just my notes for now
+## These are just my notes
 
 The Auto-Vault feature doesn't factor in jumping
 
