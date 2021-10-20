@@ -1,6 +1,3 @@
-# This doesn't exist
-## These are my notes
-
 _**Tutorial Level: `Beginner`**_
 
 ***
