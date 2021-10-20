@@ -1,3 +1,10 @@
+
+# This doesn't exist yet
+
+Prevent hackers from vaulting to impossible places. Different levels of protection with differing overhead/expense/computation.
+
+***
+
 _**Tutorial Level: `Beginner / Intermediate`**_
 
 _**Note:** Difficulty depends on you and your goals/project_
@@ -9,10 +16,6 @@ _You may have issues with the cheap anti-cheat if you lower the tolerances too m
 _If you want expensive anti-cheat with a large player count it may not be wise or particularly feasible, it depends on your project and you will need to do testing_
 
 ***
-
-# This doesn't exist yet
-
-Prevent hackers from vaulting to impossible places. Different levels of protection with differing overhead/expense/computation.
 
 # CanVault()
 _Aborts ability entirely, probably wont result in desync_
