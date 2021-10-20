@@ -1,29 +1,46 @@
-# C++ Character Class Integration
-# Does not exist yet
-## These are my notes
+# C++ Third-Party Character Class Integration
+# INCOMPLETE
 
-## Important
+## Read First
 
-_If you have a plugin that gives you a character in C++ already, that you want to provide VaultIt functionality to, then this tutorial is for you._
+### MoveIt!
+
+_If you are using `MoveIt!` then grab the `MIVIBridge` plugin [from here](https://comingsoon)_
+
+_If you are using `MIVIBridge` you must add both `VaultIt` and `MoveIt` to your project, it does not include either (they must be purchased, after all)_
+
+_Only continue if there is an additional plugin you are integrating with, otherwise the `MIVIBridge` plugin does all of this for you_
+
+_If continuing, then replace `VI` prefixes with `MIVI`_
+
+_**Warning**: This tutorial does NOT cover third-party integration with MoveIt, that is very advanced because most plugins are simply not built to be extended (even though MoveIt is) and up to you to take care of_
+
+### Who this tutorial is for
+
+_If you have a plugin that gives you a character in C++ already, that you want to provide VaultIt functionality to, then this tutorial is for you_
 
 _You can not do this in Blueprint, it is only accessible via C++_
 
-***
+_You will need to know how to extend classes in C++ at minimum and build your project, if you are unable to do this and unwilling to learn first then you will be unable to integrate pre-existing characters_
 
-_If you are using MoveIt then use the `MIVIBridge` plugin and use the `MIVI` versions of the `VI` classes instead, you don't need this tutorial, you need 
-[this tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)._
-
-***
+### Class names
 
 _Class names are provided as an example using UE convention, you can use your own_
 
-***
+### Potential integration issues
 
-_This tutorial cannot factor in any unique edge cases for your plugin_
+_This tutorial cannot factor in any unique edge cases for your plugin/character - not without the formation of psychic powers ;)_
+
+_If you get stuck, the `#vaultit-integration` [Discord channel](https://discord.gg/rk3VRYv) is available to you but there is no direct developer support for this, however there is a growing 550+ member community who may know the issue_
+
+***
 
 ## Part 1 (`MyVICharacterBase`)
 
-1. In your `<ProjectName>.Build.cs` add `"VaultIt"` and `"VIMotionWarping"` to your `PublicDependencyModuleNames`. You will also need to add your C++ plugin with the custom character class to this.
+_This is a one time reminder that if using `MIVIBridge` the class name becomes `AMyMIVICharacterBase` extending from `AMIVICharacterBase`_
+
+1. In your `<ProjectName>.Build.cs` add `"VaultIt"` and `"VIMotionWarping"` to your `PublicDependencyModuleNames`. You will also need to add your C++ plugin with the custom character class to this
+    * If using MoveIt, download the `MIVIBridge` plugin [found here](https://comingsoon) and add `"MIVIBridge"` to the `PublicDependencyModuleNames` also
 1. Make a new class (MyVICharacterBase.h and MyVICharacterBase.cpp), it can be empty or inherit from pretty much anything because you're going to replace all the content anyway
 1. Copy all of the code from `VICharacterBase` into the .h and .cpp files and rename (don't refactor) `AVICharacterBase` to `AMyVICharacterBase` by doing a search/replace in the current document `VICharacterBase` -> `MyVICharacterBase` for both the .h and .cpp
     * Omitting the `A` prefix means it will get the generated include also
