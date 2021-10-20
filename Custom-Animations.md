@@ -9,7 +9,7 @@ _This isn't just for using your own animations, it will teach you to modify exis
 
 ***
 
-Adding your own animations and how to set them up.
+# Setting up animations
 
 * Vault Slot
 * Proper blend settings
@@ -17,10 +17,12 @@ Adding your own animations and how to set them up.
 * Motion warping
 * FBIK
 
-And how to test them properly.
+# How to test them properly.
 
 * Slomo 0.2
 * Stop marker to prevent foot sliding
 * Match motion warping by snapping end to stop marker
   * If you don't you'll see snapping on blend out with slomo 0.2
 * Some animations just don't blend well
+
+# Adding your own animations 
