@@ -15,12 +15,18 @@ _If you want expensive anti-cheat with a large player count it may not be wise o
 Prevent hackers from vaulting to impossible places. Different levels of protection with differing overhead/expense/computation.
 
 # CanVault()
+_Aborts ability entirely, probably wont result in desync_
+
 Always called by both local client and server
 
 # Cheap Anti-Cheat
+_Results in desync if aborted_
 
 # Expensive Anti-Cheat
+_Results in desync if aborted_
 
 ## Custom server trace settings
+_Server can use larger tolerances to make up for client error to prevent edge cases of desync/abort or in situations with packet loss_
 
 # Custom Anti-Cheat
+_Results in desync if aborted_
