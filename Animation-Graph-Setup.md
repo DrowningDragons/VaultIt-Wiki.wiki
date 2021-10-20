@@ -7,10 +7,6 @@ _**Note:** You must complete this, watch the video the first time or you may str
 
 ***
 
-Caching Pawn
-
-Warn blueprint usage
-
 Change to auto fade out
 
 Vault Slot
@@ -34,7 +30,10 @@ The provided Anim BP is from the Third Person Template with the following change
 * Multi-threaded animation (fixed fast path issues)
 * Proper caching of character (instead of casting each update)
 * Handling of Vaulting
+    * `VIAnimation Interface` added to `Class Settings`
+        * Provides `Event Set Bone FBIK` event
     * Most logic is FBIK handling
+* When Vaulting, better blending is obtained by setting `Speed` to 0 and `Is in Air?` to false
 
 _**Continuing this tutorial is only necessary if you are adding to pre-existing Anim BP or want to create it from scratch to familiarize yourself**_
 
