@@ -1,7 +1,7 @@
 # This doesn't exist yet
 ## These are just my notes
 
-_**Tutorial Level: `Very Advanced`**_
+_**Difficulty Level: `Very Advanced`**_
 
 _**Note:** Developer support is not available for this_
 
