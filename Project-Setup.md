@@ -4,7 +4,7 @@ _**Note:** You must complete this_
 
 ***
 
-Put plugin in project not engine, so you can choose when to apply updates especially for projects that are on hold
+_Put plugin in project not engine, so you can choose when to apply updates especially for projects that are on hold_
 
 ***
 
