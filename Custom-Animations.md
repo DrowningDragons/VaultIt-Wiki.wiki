@@ -1,3 +1,9 @@
+_**Tutorial Level: `Beginner / Intermediate`**_
+
+Watch the video if you are a beginner
+
+***
+
 # This doesn't exist yet
 
 Adding your own animations and how to set them up.
