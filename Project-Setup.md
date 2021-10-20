@@ -9,19 +9,21 @@ _Put plugin in project not engine, so you can choose when to apply updates espec
 ***
 
 # What is GAS?
-You're going to hear this term a lot because it's the foundation that VaultIt is built on. It means "Gameplay Abilities System" and it handles the net prediction used for vaulting. You do not need to be familiar with GAS to use VaultIt.
+You're going to hear this term a lot because it's the foundation that `VaultIt!` is built on
+
+It means `Gameplay Abilities System` and it handles the net prediction used for vaulting and is the only reasonable way to safely and properly use root motion in a multiplayer game
 
 # Do I need to know GAS?
-Absolutely not.
+**No** - you do not
 
-It is extremely advanced and C++ only, but if you want to learn, start [here](https://github.com/tranek/GASDocumentation) and then work your way through to [here](https://github.com/tranek/GASShooter) and ask questions on [Unreal Slackers `#gameplay-ability-system`](https://discord.gg/unreal-slackers)
+_But if you want to learn it, know that GAS is extremely advanced and C++ only, you can start [here](https://github.com/tranek/GASDocumentation) and then work your way through to [here](https://github.com/tranek/GASShooter) and ask questions on [Unreal Slackers `#gameplay-ability-system`](https://discord.gg/unreal-slackers)_
 
 # Is it a new project?
 
 1. [Download the premade project here](doesntexistyet)
 1. Add `VaultIt!` to the Plugins folder
 
-_This is essentially the ThirdPersonTemplate but with requirements for `VaultIt!` added as well as some blueprints ready for your use_
+_This is essentially the Third Person Template but with `VaultIt!` added as well as some blueprints ready for your use_
 
 _You may find reading the rest to familiarize yourself with `VaultIt!` requirements worthwhile_
 
