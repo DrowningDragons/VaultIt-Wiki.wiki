@@ -9,7 +9,7 @@
 * [Change Log](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Community-Requests)
 ## Core Setup
-_Get your project setup for VaultIt!_
+_Prerequisite setup for VaultIt!_
 
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
  * [MoveIt Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)
