@@ -3,11 +3,15 @@
 
 _**Tutorial Level: `Beginner`**_
 
-_**Note:** You must complete this_
+_**Note:** You must complete this, watch the video the first time or you may struggle because the text version doesn't explain how to do anything other than what to actually do_
 
 ***
 
 Caching Pawn
+
+Warn blueprint usage
+
+Change to auto fade out
 
 Vault Slot
 
@@ -16,3 +20,37 @@ Zeroing speed etc for better blending
 Anim interface and implementation
 
 Control Rig and FBIK and LODs
+
+# Anim Blueprint Setup
+_**Animation Blueprint Virtual Machine is extremely slow, you should always do any Event Graph logic in C++ if at all possible**_
+
+_**You should always click `Class Settings` and enable `Warn About Blueprint Usage` and fix any warnings - any time a node you are warned about is running, the animation is not multi-threaded**_
+
+You can just retarget the `ThirdPerson_AnimBP` found in `VaultIt Content/Anims` if you don't already have an Anim BP.
+
+However, you should move the event graph logic to a C++ class and reparent your Anim BP if you're at all capable of doing this.
+
+The provided Anim BP is from the Third Person Template with the following changes:
+* Multi-threaded animation (fixed fast path issues)
+* Proper caching of character (instead of casting each update)
+* Handling of Vaulting
+    * Most logic is FBIK handling
+
+_**Continuing this tutorial is only necessary if you are adding to pre-existing Anim BP or want to create it from scratch to familiarize yourself**_
+
+Note that the instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task
+
+## Event Graph Setup
+_Please do this in C++ if at all possible for reasons described above, but this example is done in blueprint for ease of access_
+
+1. `Event Blueprint Initialize Animation` needs to cache your base character (see `ThirdPerson_AnimBP` for example)
+1. 
+
+## Anim Graph Setup
+
+1. Add `Slot "Vault"` just before `Output Pose` and cache it as `Vault Cache`
+1. Open the `ThirdPerson_AnimBP` from `VaultIt Content/Anims`
+1. Select & copy the entire setup connected to Output Pose
+1. Paste this setup into your own anim graph
+    1. If you can only use one limb for FBIK, you can remove the `BothHandIK` node and properties as well as either the left or right hand
+    1. If you use additional limbs, you will have to follow the pattern and it will become very convoluted very fast, decide for yourself if it's worth the pain
