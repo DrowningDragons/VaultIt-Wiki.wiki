@@ -1,3 +1,9 @@
+_**Tutorial Level: `Beginner`**_
+
+_**Note:** Should watch video the first time then use the written text as a refresher_
+
+***
+
 # Doesn't exist yet
 
 How to change vault direction
