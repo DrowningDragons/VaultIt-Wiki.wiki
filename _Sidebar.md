@@ -21,6 +21,7 @@ _Prerequisite setup for VaultIt!_
 _Getting the most out of VaultIt_
 
  * [Custom Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Custom-Animations) [[ V ]](comingsoon)
+ * [Customizing FBIK](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Customizing-FBIK) [[ V ]](comingsoon)
  * [Vault Settings](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Settings) [[ V ]](comingsoon)
  * [Vault Direction](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Direction) [[ V ]](comingsoon)
  * [State-Based Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/State-Based-Animations) [[ V ]](comingsoon)
