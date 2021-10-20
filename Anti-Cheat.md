@@ -14,6 +14,8 @@ _If you want expensive anti-cheat with a large player count it may not be wise o
 
 Prevent hackers from vaulting to impossible places. Different levels of protection with differing overhead/expense/computation.
 
+# CanVault()
+
 # Cheap Anti-Cheat
 
 # Expensive Anti-Cheat
