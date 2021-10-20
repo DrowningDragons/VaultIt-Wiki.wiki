@@ -40,7 +40,7 @@ _Note that if using `MIVIBridge` there is a C++ version of this setup available 
 1. `Event Blueprint Update Animation` should simply copy/paste from `ThirdPerson_AnimBP` to your custom Anim BP
     * Then right click on grey variables and `Create Variable '<name>'`
     * All variables should be left with default values (as they are when initially created; bools false, floats 0, etc)
-1. Fill FBIK array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
+1. Fill `FBIK` array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
 
 ## Anim Graph Setup
 _These instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task_
