@@ -12,6 +12,8 @@ _**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
 
 # Tutorial
 
+You must be on `MoveIt!` version 2.328 or higher
+
 1. [Download the plugin here](comingsoon)
     * There are precompiled binaries for 4.26 and 4.27, if using any UE5 branches you need to handle that yourself
     * Make sure you get the correct binaries
