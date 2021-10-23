@@ -38,6 +38,10 @@ _If you get stuck, the `#vaultit-integration` [Discord channel](https://discord.
 
 ***
 
+# A Working Example
+
+Even if you're not using MoveIt you could download the `MIVIBridge` plugin to see how I integrate the two plugins with each other and do the same for your plugin.
+
 # Part 1 (`MyVICharacterBase`)
 
 _This is a one time reminder that if using `MIVIBridge` the class name becomes `AMyMIVICharacterBase` extending from `AMIVICharacterBase`_
