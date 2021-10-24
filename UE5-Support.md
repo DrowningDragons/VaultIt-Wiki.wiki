@@ -5,6 +5,8 @@ _**Tutorial Level: `Beginner`**_
 
 _**Note:** Requires C++_
 
+_We cannot support UE5 until it fully releases, so you need to do the changes yourself_
+
 ***
 
 Delegates missing float DeltaTime
