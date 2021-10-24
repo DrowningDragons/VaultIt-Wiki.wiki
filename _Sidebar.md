@@ -38,11 +38,10 @@ _A way to get started on your own features_
 
  * [Auto-Jump with Auto-Vault](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Auto-Jump-with-Auto-Vault)
  * [Pawn Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Pawn-Setup)
-## Community User Tutorials
-_Tutorials contributed by community members_
 
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/FAQ)
  * [Known Issues & Bugs](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Known-Issues-&-Bugs)
 
-***
+## Community User Tutorials
+_Tutorials contributed by community members_
