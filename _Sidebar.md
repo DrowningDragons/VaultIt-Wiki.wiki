@@ -32,7 +32,8 @@ _Getting the most out of VaultIt_
 ## Extras
 _Additional Tutorials_
 
- * [Ninja Character (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Ninja-Character-Integration) [[ V ]](comingsoon)
+ * [Ninja Character](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Ninja-Character-Integration) [[ V ]](comingsoon)
+ * [UE5 Support](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/UE5-Support) [[ V ]](comingsoon)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/FAQ)
  * [Known Issues & Bugs](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Known-Issues-&-Bugs)
