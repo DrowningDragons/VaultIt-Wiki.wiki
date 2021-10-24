@@ -14,5 +14,8 @@ Pawns do not support root motion, but a specific Pawn that can support root moti
 
 [Read here for more information](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Pawn-Setup)
 
+## My character doesn't vault fluidly around my environment
+This is an indication that your collision meshes are poor, test it in a simple environment such as the included map, if that works fine then fix the collisions in your level. Most third party content is not made with vaulting in mind.
+
 ## I'm getting unresolved external symbols when extending VaultIt in C++
 At minimum your `.Build.cs` must add the following to `PublicDependencyModuleNames`: `"VaultIt"`, `"GameplayAbilities"`, `"VIMotionWarping"`
