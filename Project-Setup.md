@@ -24,7 +24,7 @@ _But if you want to learn it:_
 
 # Is it a new project?
 
-1. [Download the premade project here](doesntexistyet) - It is exactly what we're going to make right here
+1. [Download the premade project](doesntexistyet) - It is exactly what we're going to make right here
 1. Add `VaultIt!` to the Plugins folder
 
 _This is essentially the Third Person Template but with `VaultIt!` added as well as some blueprints ready for your use_
