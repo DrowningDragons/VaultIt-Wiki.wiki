@@ -17,3 +17,5 @@ _**Note:** You must complete this_
         * [Learn about LODs with VaultIt! here](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization)
         * UE4 has amazing skeletal mesh auto LOD tools; use them!
         * LOD `0`, `1`, `2` == 3 LODs is what `VaultIt!` expects by default, but you can of course change it (in either direction)
+
+Note to self: Retargeting Prep
