@@ -42,9 +42,9 @@ _If you get stuck, the `#vaultit-integration` [Discord channel](https://discord.
 
 Even if you're not using MoveIt you could download the `MIVIBridge` plugin to see how I integrate the two plugins with each other and do the same for your plugin.
 
-This tutorial creates three different characters to separate out the functionality, but once you're familiar with it, you could do it in a single character which is what the video tutorial does.
+This tutorial creates three different characters to separate out the functionality, but once you're familiar with it, you could do it in a single character.
 
-This tutorial also does the work inside the project but it is better suited to a plugin. It is simply easier for people this way.
+This tutorial also does the work inside the project but it is better suited to a plugin. It is simply easier to understand this way. If you do it in a plugin it keeps your project tidy and lets you re-use it in other projects easily.
 
 # Part 1 (`MyVICharacterBase`)
 
