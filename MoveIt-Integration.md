@@ -26,4 +26,6 @@ You must be on `MoveIt!` version 2.328 or higher
 To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 
 # Blueprints
-In the `MIVIBridge Content` folder you can find an example animation blueprint to see where MoveIt wants you to put the VaultIt specific logic
+In the `MIVIBridge Content` folder you can find an example animation blueprint to see where MoveIt wants you to put the VaultIt specific logic.
+
+For the character blueprint, you can just duplicate one from the base `VaultIt Content` folder then reparent it from `VICharacter` to `MIVICharacter`
