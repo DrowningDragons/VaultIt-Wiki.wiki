@@ -6,6 +6,8 @@ _**Tutorial Level: `Beginner`**_
 
 [You can learn about MoveIt here](https://www.unrealengine.com/marketplace/moveit-locomotion-system)
 
+In short, it is a high quality multiplayer locomotion system that pairs very well with VaultIt.
+
 `VaultIt!` and `MoveIt!` are both standalone plugins, however they are also designed to optionally be used together and the plugin provided here at no cost will do the integration for you
 
 # Tutorial
