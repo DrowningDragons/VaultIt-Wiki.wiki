@@ -2,6 +2,8 @@ _**Tutorial Level: `Beginner`**_
 
 _**Note:** You must complete this, watch the video the first time or you may struggle because the text version doesn't explain how to do anything other than telling you what needs to be done_
 
+_**Warning:** This part requires animation retargeting which is a UE4 feature, you can ask for help on the Discord but it's a community request as this is not a part of VaultIt, merely a requirement_
+
 ***
 
 # Anim Blueprint Setup
