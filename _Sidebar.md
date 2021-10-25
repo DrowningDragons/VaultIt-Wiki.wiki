@@ -13,7 +13,7 @@ _Prerequisite setup for VaultIt!_
 
  * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/pcaGfCioDxc)
  * [Fixing GA_Vault](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Fixing-GA_Vault)
- * [MoveIt Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)m
+ * [MoveIt Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)
  * [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](https://youtu.be/xiut5bAwM88)
  * [Animation Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Setup) [[ V ]](comingsoon)
