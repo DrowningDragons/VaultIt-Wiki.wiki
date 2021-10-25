@@ -20,3 +20,5 @@ FTransform ProcessRootMotionPreConvertToWorld(const FTransform& InVIRootMotion, 
 FTransform ProcessRootMotionPostConvertToWorld(const FTransform& InVIRootMotion, class UCharacterMovementComponent* CharacterMovementComponent, float DeltaTime);
 ```
 Note the addition of `float DeltaTime`
+
+Now remove `"EngineVersion"` from VaultIt.uplugin so it doesn't bug you every time you open the project.
