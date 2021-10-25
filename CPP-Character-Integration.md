@@ -86,7 +86,7 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
 
 ### Creating Custom ASC
 
-This is the more unfortunate circumstance to be in, because either plugin will have to inherit from the other's ASC. It is up to you to determine which ASC is the parent or the child. For this example, the child (inheriting from the custom ASC) will be `UVIAbilitySystemComponent` and the one your character ultimately uses.
+This is the more unfortunate circumstance to be in, because either plugin will have to inherit from the other's ASC and every time you update the plugin, you'll have to redo it. It is up to you to determine which ASC is the parent or the child. For this example, the child (inheriting from the custom ASC) will be `UVIAbilitySystemComponent` and the one your character ultimately uses.
 
 `UVIAbilitySystemComponent` does not miss any super calls, therefore it does not mess with any logic. However, you should be careful that your custom ASC does not override/remove logic `UVIAbilitySystemComponent` requires.
 
