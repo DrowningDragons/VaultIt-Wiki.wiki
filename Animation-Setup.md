@@ -42,6 +42,9 @@ _Note that if using `MIVIBridge` there is a C++ version of this setup available 
     1. If you can only use one limb for FBIK, you can remove the `BothHandIK` node and properties as well as either the left or right hand
     1. If you use additional limbs, you will have to follow the pattern and it will become very convoluted very fast, decide for yourself if it's worth the pain
 
+# Control Rig Setup
+The explanation for this is in the video. You need to re-create the control rigs that VaultIt uses for your specific character and assign them in the Anim BP.
+
 # Retarget Vault Animations
 Retarget the vault montages, it's worth making sure everything works using them before setting up your own later if you have custom animations.
 
