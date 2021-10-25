@@ -16,7 +16,7 @@ _Prerequisite setup for VaultIt!_
  * [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](https://youtu.be/xiut5bAwM88)
  * [Animation Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Animation-Setup) [[ V ]](https://youtu.be/BTtHOdv-RrI)
- * [AI Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/AI-Character-Setup) [[ V ]](comingsoon)
+ * [AI Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/AI-Character-Setup) [[ V ]](https://youtu.be/HYA8VNhZtlI)
 ## Knowledge & Features
 _Getting the most out of VaultIt_
 
