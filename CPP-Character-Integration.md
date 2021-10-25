@@ -86,13 +86,11 @@ This is the part where we provide the `UVIAbilitySystemComponent` as well as a h
 
 ### Creating Custom ASC
 
-1. Create `MyVIAbilitySystemComponent`, it does not matter what it inherits from because you will replace it similar to the character in `Part 1`
-1. Copy the .h and .cpp from `UVIAbilitySystemComponent` to your `MyVIAbilitySystemComponent`
-1. Rename (don't refactor) `UVIAbilitySystemComponent` to `UMyVIAbilitySystemComponent` by doing a search/replace in the current document `VIAbilitySystemComponent` -> `MyVIAbilitySystemComponent` for both the .h and .cpp
-1. Replace `VAULTIT_API` with `<YOURPROJECTNAME>_API`
-1. Replace `public UAbilitySystemComponent` with `public AMyCustomAbilitySystemComponent` (using your actual custom ASC's class name)
-    * Remove `#include "AbilitySystemComponent.h"` and replace it with the include for your custom ASC
-1. Proceed to `Pathway B`
+This is the more unfortunate circumstance to be in, because either plugin will have to inherit from the other's ASC. It is up to you to determine which ASC is the parent or the child. For this example, the child (inheriting from the custom ASC) will be `UVIAbilitySystemComponent` and the one your character ultimately uses.
+
+`UVIAbilitySystemComponent` does not miss any super calls, therefore it does not mess with any logic. However, you should be careful that your custom ASC does not override/remove logic `UVIAbilitySystemComponent` requires.
+
+After you have extended the ASC - Proceed to `Pathway B`
 
 ## Pathway B (Replacing ASC with VaultIt's)
 
