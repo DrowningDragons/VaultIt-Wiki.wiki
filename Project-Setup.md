@@ -2,8 +2,6 @@ _**Tutorial Level: `Beginner`**_
 
 _**Note:** You must complete this_
 
-_Put plugin in the project, not just engine, so you can choose when to apply updates especially for projects that are on hold_
-
 ***
 
 # What is GAS?
@@ -22,45 +20,25 @@ _But if you want to learn it:_
 * _Then work your way through to [here](https://github.com/tranek/GASShooter)_
 * _Ask questions on [Unreal Slackers `#gameplay-ability-system`](https://discord.gg/unreal-slackers)_
 
-# Is it a new project?
-
-1. [Download the premade project](doesntexistyet) - It is exactly what we're going to make right here
-1. Add `VaultIt!` to the Plugins folder
-
-_This is essentially the Third Person Template but with `VaultIt!` added as well as some blueprints ready for your use_
-
-_If using MoveIt or another plugin based C++ character, delete the blueprints from the project_
-
-## Using MoveIt?
+# Using MoveIt?
 
 Make sure to get the input file [from the MoveIt wiki!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki) before proceeding
 
-## Add Vault Input
+# Add Vault Input
 
 How does vaulting occur in your game?
 
 * If you only vault when pressing the "Jump" key, then you don't need an input
-    * If using the premade project or duplicated the `VaultIt!` character blueprint then remove the `Vault` input or `V` key and associated functions
 * If there is any scenario where an independent vault key can be used, or is used, then you should add a `Vault` input to your inputs under Project Settings
-    * If using the premade project or duplicated the `VaultIt!` character then replace the `V` key input with your new `Vault` input
 
-## Add GameplayTags
+# Add GameplayTags
 
-_If using the premade project, this has been done for you_
-
-This is what you want, select the `Pathway` below that is most appropriate for you to achieve it
+This is what you want, follow the steps below to achieve it
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/ProjectSetup_GameplayTags.png)
 
 ![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/ProjectSetup_GameplayTags.png)
 
-### Pathway A
-
-* You can download [DefaultGameplayTags.ini from here](comingsoon) if you don't have anything setup already
-    * Place it in your /ProjectName/Config folder
-
-### Pathway B
-* Otherwise follow these steps:
 1. Open (Toolbar) Edit -> Project Settings -> Project/GameplayTags
 1. Add the following GameplayTags:
     * `Ability.Vault`
@@ -71,21 +49,24 @@ This is what you want, select the `Pathway` below that is most appropriate for y
     * `State.Vaulting`
     * `State.VaultingRemoval`
 
-# Asset Manager
-
-_If using the premade project, this has been done for you_
-
-If you are not using any other GAS based plugin, you will need to assign `VIAssetManager`:
-1. Open (Toolbar) Edit -> Project Settings -> Engine/General Settings
-1. Click the dropdown arrow under `Default classes` Category
-1. Assign `VIAssetManager` to `Asset Manager Class`
-
 # Collision Setup
-
-_If using the premade project, this has been done for you_
 
 `VaultIt!` requires the following profile to be created:
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/ProjectSetup_CollisionProfile.png)
 
 ![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/ProjectSetup_CollisionProfile.png)
+# Add VaultIt to your project
+
+The plugin utilizes the tags above, by having them exist before the plugin is added, they should be automatically assigned for you. If you added/enabled VaultIt prior to the tags, you might need to assign them to the VIPawnVaultComponent on the character
+
+It is best to add the plugin specifically to the project instead of using it from the engine because then you can update on a case-by-case and as needed basis (which is great when your projects on hold)
+
+If you leave a copy in both the engine and project, it will always use the one in your project but the launcher will still tell you when there is an update
+
+# Asset Manager
+
+If you are not using any other GAS based plugin, you will need to assign `VIAssetManager`:
+1. Open (Toolbar) Edit -> Project Settings -> Engine/General Settings
+1. Click the dropdown arrow under `Default classes` Category
+1. Assign `VIAssetManager` to `Asset Manager Class`
