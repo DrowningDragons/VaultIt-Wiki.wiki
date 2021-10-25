@@ -51,7 +51,7 @@ This tutorial also does the work inside the project but it is better suited to a
 _This is a one time reminder that if using `MIVIBridge` the class name becomes `AMyMIVICharacterBase` extending from `AMIVICharacterBase`_
 
 1. In your `<ProjectName>.Build.cs` add `"VaultIt"`, `"VIMotionWarping"` and `"GameplayAbilities"` to your `PublicDependencyModuleNames`. You will also need to add your C++ plugin with the custom character class to this
-    * If using MoveIt, download the `MIVIBridge` plugin [found here](https://comingsoon) and add `"MIVIBridge"` to the `PublicDependencyModuleNames` also
+    * If using MoveIt, download the `MIVIBridge` plugin [found here](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration) and add `"MIVIBridge"` to the `PublicDependencyModuleNames` also
 1. Make a new class (MyVICharacterBase.h and MyVICharacterBase.cpp), it can be empty or inherit from pretty much anything because you're going to replace all the content anyway
 1. Copy the .h and .cpp from `VICharacterBase` to your `MyVICharacterBase`
 1. Rename (don't refactor) `AVICharacterBase` to `AMyVICharacterBase` by doing a search/replace in the current document `VICharacterBase` -> `MyVICharacterBase` for both the .h and .cpp
