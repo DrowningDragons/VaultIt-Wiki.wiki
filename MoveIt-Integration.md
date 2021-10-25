@@ -1,7 +1,5 @@
 _**Tutorial Level: `Beginner`**_
 
-_**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
-
 ***
 
 # What is MoveIt?
@@ -14,9 +12,11 @@ _**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
 
 You must be on `MoveIt!` version 2.328 or higher
 
-1. [Download the plugin here](comingsoon)
+1. [Download the plugin here](https://github.com/DrowningDragons/MIVIBridge)
 1. Add `MIVIBridge`, `VaultIt!`, and `MoveIt!` to your project and they will enable on next load.
-    * `MIVIBridge` can not provide `VaultIt!` or `MoveIt!` for you
+    * `MIVIBridge` can not provide `VaultIt!` or `MoveIt!` for you, without these it cannot be compiled
+      * If you are using a C++ project then open the .sln and build
+      * If you are using a BP only project then it should build MIVIBridge for you when you open it next
 
 * If you aren't doing the tutorial [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration) then you should already have a character working with `MoveIt!` before proceeding
 * If you are doing the above tutorial, then you should have a character working with your custom class where `MoveIt!` is concerned after completing the above tutorial
