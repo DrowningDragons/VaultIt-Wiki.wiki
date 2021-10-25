@@ -1,4 +1,4 @@
-_**Tutorial Level: `Beginner`**_
+_**Tutorial Level: `Beginner / Intermediate`**_
 
 _**Note:** You must complete this, watch the video the first time or you may struggle because the text version doesn't explain how to do anything other than telling you what needs to be done_
 
