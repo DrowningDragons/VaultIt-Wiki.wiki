@@ -38,7 +38,6 @@ _Note that if using `MIVIBridge` there is a C++ version of this setup available 
 1. Fill `FBIK` array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
 
 ## Anim Graph Setup
-
 1. Add `Slot "Vault"` just before `Output Pose` and cache it as `Vault Cache`
 1. Open the `ThirdPerson_AnimBP` from `VaultIt Content/Anims`
 1. Select & copy the entire setup connected to Output Pose
@@ -47,7 +46,6 @@ _Note that if using `MIVIBridge` there is a C++ version of this setup available 
     1. If you use additional limbs, you will have to follow the pattern and it will become very convoluted very fast, decide for yourself if it's worth the pain
 
 # Retarget Vault Animations
-
 Retarget the vault montages, it's worth making sure everything works using them before setting up your own later if you have custom animations.
 
 Assign these to the character blueprint.
