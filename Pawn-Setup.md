@@ -24,4 +24,4 @@ This is hard-coded to the character, you will need to write a module that is har
 
 # PlayMontageForMeshAndWait
 
-I do not know if you need to make a custom version of this, it only calls `ACharacter::SetAnimRootMotionTranslationScale` so if you are not scaling the root motion then you probably don't need it. I do not believe `VaultIt!` uses this by default.
+This only calls `ACharacter::SetAnimRootMotionTranslationScale` so if you are not scaling the mesh then you probably don't need it. `VaultIt!` uses this by default if the character's mesh scale Z is not 1.0.
