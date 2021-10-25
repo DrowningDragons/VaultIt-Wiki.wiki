@@ -3,13 +3,9 @@
 
 _**Tutorial Level: `Beginner`**_
 
-_**Note:** You must complete this, watch the video the first time or you may struggle because the text version doesn't explain how to do anything other than what to actually do_
+_**Note:** You must complete this, watch the video the first time or you may struggle because the text version doesn't explain how to do anything other than telling you what needs to be done_
 
 ***
-
-Anim interface and implementation
-
-Control Rig and FBIK and LODs
 
 # Anim Blueprint Setup
 _**Animation Blueprint Virtual Machine is extremely slow, you should always do any Event Graph logic in C++ if at all possible**_
@@ -23,13 +19,12 @@ However, you should move the event graph logic to a C++ class and reparent your 
 The provided Anim BP is from the Third Person Template with the following changes:
 * Multi-threaded animation (fixed fast path issues)
 * Proper caching of character (instead of casting each update)
+* Jump vs. Fall detection and Transition
 * Handling of Vaulting
     * `VIAnimation Interface` added to `Class Settings`
         * Provides `Event Set Bone FBIK` event
     * Most logic is FBIK handling
 * When Vaulting, better blending is obtained by setting `Speed` to 0 and `Is in Air?` to false
-
-_**Continuing this tutorial is only necessary if you haven't retargeted the `ThirdPerson_AnimBP` or want to familiarize yourself**_
 
 ## Event Graph Setup
 _Please do this in C++ if at all possible for reasons described above, but this example is done in blueprint for ease of access_
@@ -43,7 +38,6 @@ _Note that if using `MIVIBridge` there is a C++ version of this setup available 
 1. Fill `FBIK` array with the bones used (you can copy/paste the array from `ThirdPerson_AnimBP` if the bone names are the same (not case sensitive FYI)
 
 ## Anim Graph Setup
-_These instructions below apply even if using `MIVIBridge` because both bridged plugins could change and keeping them updated would be a large amount of work for such a simple task_
 
 1. Add `Slot "Vault"` just before `Output Pose` and cache it as `Vault Cache`
 1. Open the `ThirdPerson_AnimBP` from `VaultIt Content/Anims`
@@ -51,3 +45,9 @@ _These instructions below apply even if using `MIVIBridge` because both bridged 
 1. Paste this setup into your own anim graph
     1. If you can only use one limb for FBIK, you can remove the `BothHandIK` node and properties as well as either the left or right hand
     1. If you use additional limbs, you will have to follow the pattern and it will become very convoluted very fast, decide for yourself if it's worth the pain
+
+# Retarget Vault Animations
+
+Retarget the vault montages, it's worth making sure everything works using them before setting up your own later if you have custom animations.
+
+Assign these to the character blueprint.
