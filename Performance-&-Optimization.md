@@ -9,8 +9,13 @@ _**Tutorial Level: `Intermediate`**_
 
 AutoVault
 
+Skip AutoVault
+
+Skip FBIK
+
 * LODs
   * AutoLOD
+  * LOD2 is too expensive
 
 AntiCheat
 
