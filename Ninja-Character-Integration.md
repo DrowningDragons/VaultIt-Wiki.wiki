@@ -10,4 +10,4 @@ _**Note:** Difficulty depends on what you're trying to achieve_
 
 Simply reparent your `VICharacter` BP to `VINinjaCharacter` after adding the plugin to your project.
 
-If you need to use a custom ASC, have an extra C++ character, or do something differently, then use it as an example of how to achieve it. That's when this tutorial level stops being beginner :)
+If you need to use a custom ASC, have an extra C++ character, or do something differently, then use it as an example of how to achieve it and be sure to read up on the [C++ Character Integration](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration) tutorial. That's when this tutorial level stops being beginner :)
