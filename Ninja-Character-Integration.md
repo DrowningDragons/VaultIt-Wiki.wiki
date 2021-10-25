@@ -1,6 +1,3 @@
-# This doesn't exist yet
-## These are just my notes
-
 _**Tutorial Level: `Beginner / Intermediate / Advanced`**_
 
 _**Note:** Difficulty depends on what you're trying to achieve_
