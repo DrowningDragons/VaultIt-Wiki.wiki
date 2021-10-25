@@ -8,3 +8,5 @@ _**Note:** This isn't just for using your own animations, it will teach you to m
 ***
 
 This [video only tutorial](comingsoon) covers animation customization and setup, adding your own animations, animation settings.
+
+It goes over montage setup, blending settings and how to test, motion warping setup, FBIK setup.
