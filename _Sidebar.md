@@ -11,7 +11,7 @@
 ## Core Setup
 _Prerequisite setup for VaultIt!_
 
- * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](comingsoon)
+ * [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/pcaGfCioDxc)
  * [MoveIt Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/MoveIt-Integration)
  * [C++ Character Integration (Optional)](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration)
  * [Character Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Character-Setup) [[ V ]](comingsoon)
