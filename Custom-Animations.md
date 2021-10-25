@@ -23,6 +23,5 @@ _This isn't just for using your own animations, it will teach you to modify exis
 * Stop marker to prevent foot sliding
 * Match motion warping by snapping end to stop marker
   * If you don't you'll see snapping on blend out with slomo 0.2
-* Some animations just don't blend well
 
 # Adding your own animations 
