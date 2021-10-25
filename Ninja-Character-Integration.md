@@ -7,6 +7,4 @@ _**Note:** Placeholder_
 
 ***
 
-Doesn't deal with future gravity orientation changes and needs to compensate, because it's not tracing the future orientation
-
-Potentially provide greater vault height?
+Has bug in NinjaCharacter itself where it teleports root motion incorrectly more based on latency and axis direction away from Z-Up
