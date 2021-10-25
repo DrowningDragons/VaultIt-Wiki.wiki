@@ -8,11 +8,10 @@ _**Note:** Only need to do this if you want to have AI that vault_
 
 ***
 
+Minimal Replication
 Enable AutoVault
 
 NavMesh based on vault height
-
-Mention the example map and example AI
 
 Nav Link Proxy (link to docs, UE topic) (jump vs launch character)
 
