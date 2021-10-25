@@ -30,7 +30,6 @@ _Getting the most out of VaultIt_
  * [Performance & Optimization](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization) [[ V ]](comingsoon)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
 ## Extras
-_Additional Tutorials_
 
  * [Ninja Character](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Ninja-Character-Integration)
  * [UE5 Support](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/UE5-Support) [[ V ]](comingsoon)
