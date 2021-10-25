@@ -15,10 +15,6 @@ _**Notes:** Precompiled binaries for UE4 are included so C++ is not required_
 You must be on `MoveIt!` version 2.328 or higher
 
 1. [Download the plugin here](comingsoon)
-    * There are precompiled binaries for 4.26 and 4.27, if using any UE5 branches you need to handle that yourself
-    * Make sure you get the correct binaries
-        * If using UE5 EA, you need 4.26
-        * If using UE5 Main, you need 4.27
 1. Add `MIVIBridge`, `VaultIt!`, and `MoveIt!` to your project and they will enable on next load.
     * `MIVIBridge` can not provide `VaultIt!` or `MoveIt!` for you
 
