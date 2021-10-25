@@ -2,4 +2,4 @@ _**Tutorial Level: `Beginner`**_
 
 ***
 
-[Video only tutorial](comingsoon)
+[Video only tutorial](https://youtu.be/0EansClX85A)
