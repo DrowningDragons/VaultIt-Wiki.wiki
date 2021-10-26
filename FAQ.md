@@ -17,7 +17,7 @@ However, if you are integrating with MoveIt or NinjaCharacter, bridge plugins th
 * `ACharacter`: Yes, or copy the logic into your own ([see C++ integration tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration))
 
 ## Does this work with Pawns?
-Not unless you're particularly skilled or I eventually add support. VaultIt! is fully modular, but that doesn't mean Pawns can play root motion which is the required criteria Unreal Engine doesn't meet
+Not unless you're particularly skilled or I eventually add support. VaultIt! is modular, but that doesn't mean Pawns can play root motion which is the required criteria Unreal Engine doesn't meet
 
 ### Why not?
 Pawns do not support root motion, but a specific Pawn that can support root motion may be added in the future for AI purposes, however this is not guaranteed
