@@ -22,10 +22,7 @@ _Aborts ability entirely, probably wont result in desync_
 
 Always called by both local client and server
 
-# Cheap Anti-Cheat
-_Results in desync if aborted_
-
-# Expensive Anti-Cheat
+# Anti-Cheat
 _Results in desync if aborted_
 
 ## Custom server trace settings
