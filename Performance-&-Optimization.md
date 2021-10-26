@@ -11,12 +11,13 @@ AutoVault
 
 Skip AutoVault
 
+Jump Key Priority
+
 Skip FBIK
 
 * LODs
   * AutoLOD
-  * LOD2 is too expensive
-
-AntiCheat
+     * Morph Target Bug
+  * Use LOD3
 
 Etc
