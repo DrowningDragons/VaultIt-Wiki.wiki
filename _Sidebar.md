@@ -9,7 +9,7 @@
 * [Change Log](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Community-Requests)
 
-_Tutorials should be completed in sequence_
+_**Tutorials should be completed in sequence**_
 
 ## Core Setup
 _Prerequisite setup for VaultIt!_
