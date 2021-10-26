@@ -9,6 +9,8 @@ Definitely not supported, `VaultIt!` is entirely built around root motion and mo
 ## I don't know C++ or GAS can I still use VaultIt?
 Yes, definitely, it only becomes difficult when integrating with another C++ Character and/or AbilitySystemComponent
 
+However, if you are integrating with MoveIt or NinjaCharacter, bridge plugins that do this for you are provided if you look at the sidebar for them
+
 ## Do I need to use your custom classes?
 * `UCharacterMovementComponent`: Does not use custom CMC
 * `UAbilitySystemComponent`: Yes, you must use or extend VaultIt's
