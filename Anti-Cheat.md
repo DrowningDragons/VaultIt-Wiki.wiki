@@ -23,5 +23,8 @@ Always called by both local client and server
 # Anti-Cheat
 _Results in desync if aborted_
 
+## ComputeVault() can fail
+_Consider using higher tolerances for trace settings on server_
+
 # Custom Anti-Cheat
 _Results in desync if aborted_
