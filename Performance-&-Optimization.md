@@ -1,21 +1,5 @@
-# This doesn't exist yet
-## These are just my notes
-
 _**Tutorial Level: `Intermediate`**_
 
 ***
 
-`stat VaultIt`
-
-AutoVault
-
-Skip AutoVault
-
-Jump Key Priority
-
-Skip FBIK
-Use LOD3
-
-* LODs
-  * AutoLOD
-     * Morph Target Bug
+[Video only tutorial](https://youtu.be/h1aG1oJFViY)
