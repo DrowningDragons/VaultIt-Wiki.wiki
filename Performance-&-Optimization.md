@@ -14,10 +14,8 @@ Skip AutoVault
 Jump Key Priority
 
 Skip FBIK
+Use LOD3
 
 * LODs
   * AutoLOD
      * Morph Target Bug
-  * Use LOD3
-
-Etc
