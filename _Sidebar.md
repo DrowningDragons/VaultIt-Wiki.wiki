@@ -28,7 +28,7 @@ _Getting the most out of VaultIt_
  * [First Person](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/First-&-Third-Person) [[ V ]](comingsoon)
  * [Network Testing](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Network-Testing) [[ V ]](https://youtu.be/IwpqCkih1Pk)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](https://youtu.be/Vm4w5MsfB5c)
- * [Performance & Optimization](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization) [[ V ]](comingsoon)
+ * [Performance & Optimization](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization) [[ V ]](https://youtu.be/h1aG1oJFViY)
 ## Extras
 
  * [Ninja Character](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Ninja-Character-Integration)
