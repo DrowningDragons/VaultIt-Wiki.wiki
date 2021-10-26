@@ -12,7 +12,7 @@ Yes, definitely, it only becomes difficult when integrating with another C++ Cha
 However, if you are integrating with MoveIt or NinjaCharacter, bridge plugins that do this for you are provided if you look at the sidebar for them
 
 ## Do I need to use your custom classes?
-* `UCharacterMovementComponent`: Does not use custom CMC
+* `UCharacterMovementComponent`: No, does not use custom CMC
 * `UAbilitySystemComponent`: Yes, you must use or extend VaultIt's
 * `ACharacter`: Yes, or copy the logic into your own ([see C++ integration tutorial](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/CPP-Character-Integration))
 
