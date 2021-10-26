@@ -25,8 +25,5 @@ Always called by both local client and server
 # Anti-Cheat
 _Results in desync if aborted_
 
-## Custom server trace settings
-_Server can use larger tolerances to make up for client error to prevent edge cases of desync/abort or in situations with packet loss_
-
 # Custom Anti-Cheat
 _Results in desync if aborted_
