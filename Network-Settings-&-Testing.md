@@ -7,6 +7,8 @@ _**Note:** Difficulty depends on how far you go_
 
 ***
 
+[Download clumsy for free here](https://jagt.github.io/clumsy/)
+
 Covers use of clumsy to simulate and force poor networking conditions and see how they are handled
 
 `p.netshowcorrections 1`
