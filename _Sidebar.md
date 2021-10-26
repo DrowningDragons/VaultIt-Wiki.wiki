@@ -26,7 +26,7 @@ _Getting the most out of VaultIt_
  * [Vault Trace Settings](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Vault-Trace-Settings) [[ V ]](https://youtu.be/tU4tU_4rrrA)
  * [State-Based Animations](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/State-Based-Animations) [[ V ]](https://youtu.be/NH57YUbyrx0)
  * [First Person](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/First-&-Third-Person) [[ V ]](comingsoon)
- * [Network Testing](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Network-Testing) [[ V ]](comingsoon)
+ * [Network Testing](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Network-Testing) [[ V ]](https://youtu.be/IwpqCkih1Pk)
  * [Performance & Optimization](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Performance-&-Optimization) [[ V ]](comingsoon)
  * [Anti-Cheat](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Anti-Cheat) [[ V ]](comingsoon)
 ## Extras
