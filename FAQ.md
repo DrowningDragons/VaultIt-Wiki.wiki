@@ -6,6 +6,9 @@ If you purchased vaulting animations they should always have root motion, it mak
 ## Can I Vault without a mesh playing an animation
 Definitely not supported, `VaultIt!` is entirely built around root motion and motion warping (which applies root motion)
 
+## I don't know C++ or GAS can I still use VaultIt?
+Yes, definitely, it only becomes difficult when integrating with another C++ Character and/or AbilitySystemComponent
+
 ## Do I need to use your custom classes?
 * `UCharacterMovementComponent`: Does not use custom CMC
 * `UAbilitySystemComponent`: Yes, you must use or extend VaultIt's
