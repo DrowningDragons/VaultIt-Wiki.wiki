@@ -8,7 +8,7 @@ _**Tutorial Level: `Beginner`**_
 
 In short, it is a high quality multiplayer locomotion system that pairs very well with VaultIt.
 
-`VaultIt!` and `MoveIt!` are both standalone plugins, however they are also designed to optionally be used together and the plugin provided here at no cost will do the integration for you
+`VaultIt!` and `MoveIt!` are both standalone plugins, however they are also designed to optionally be used together and the plugin provided here at no cost will do the integration for you so that it will compile when you next open your project (I can't include precompiled binaries)
 
 # Notes
 
