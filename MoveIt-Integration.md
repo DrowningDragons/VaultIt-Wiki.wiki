@@ -16,7 +16,7 @@ You must be on `MoveIt!` version 2.328 or higher.
 
 This works for both C++ projects and BP only projects
 
-It is recommended (but not required) that all plugins go in your project folder
+It is recommended (but not required) that all plugins go in your project folder - However, MIVIBridge _must_ go in your project plugins folder
 
 # Tutorial
 
