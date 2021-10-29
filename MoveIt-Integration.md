@@ -12,7 +12,9 @@ In short, it is a high quality multiplayer locomotion system that pairs very wel
 
 # Tutorial
 
-You must be on `MoveIt!` version 2.328 or higher
+You must be on `MoveIt!` version 2.328 or higher.
+
+_This works for both C++ projects and BP only projects. It is recommended (but not required) that all plugins go in your project folder_
 
 1. [Download the plugin here](https://github.com/DrowningDragons/MIVIBridge)
 1. Add `MIVIBridge`, `VaultIt!`, and `MoveIt!` to your project and they will enable on next load.
