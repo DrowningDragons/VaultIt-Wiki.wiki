@@ -32,7 +32,8 @@ It is recommended (but not required) that all plugins go in your project folder 
 To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 
 # Blueprints
-In the `MIVIBridge Content` folder you can find an example animation blueprint to see where MoveIt wants you to put the VaultIt specific logic.
+
 
 1. For the character blueprint, you can just duplicate one from the base `VaultIt Content` folder then reparent it from `VICharacter` to `MIVICharacter`
 1. For Animation Blueprint, you should inherit from `MIVIAnimInstance` or for the first person mesh if using one, from `MIVIAnimInstanceFP`
+    * In the `MIVIBridge Content` folder you can find an example animation blueprint to see where MoveIt wants you to put the VaultIt specific logic.
