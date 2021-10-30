@@ -40,10 +40,6 @@ To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningD
 
 ## Using MISpringArmComponent
 
-By default the camera wont move when vaulting with the setting `Character Move During Jump` disabled. You have two options for handling this.
+By default the camera wont move when vaulting with the setting `Character Move During Jump` disabled.
 
-* Interpolate after vaulting
-  1. `Event On Stop Vault Ability` connects to the spring arm's `On Character Landed` (along with `On Landed`)
-* Interpolate during vaulting
-  1. `Event Start Vault Ability` calls parent function then enables `Character Move During Jump`
-  1. `Event On Stop Vault Ability` disables `Character Move During Jump`
+`Event On Stop Vault Ability` connects to the spring arm's `On Character Landed` (along with `On Landed`) to cause it to interpolate after vaulting.
