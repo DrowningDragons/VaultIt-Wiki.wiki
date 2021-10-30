@@ -33,8 +33,11 @@ To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningD
 
 # Blueprints
 
-
 1. For the character blueprint, you can just duplicate one from the base `VaultIt Content` folder then reparent it from `VICharacter` to `MIVICharacter`
 1. For Animation Blueprint, you should inherit from `MIVIAnimInstance` or for the first person mesh if using one, from `MIVIAnimInstanceFP`
     * In the `MIVIBridge Content` folder you can find an example animation blueprint to see where MoveIt wants you to put the VaultIt specific logic
         * Don't attempt to use this animation blueprint, it will become outdated and is missing a lot
+
+## Using MISpringArmComponent
+
+`Event On Stop Vault Ability` must connect to the spring arm's `On Character Landed` (along with `On Landed`)
