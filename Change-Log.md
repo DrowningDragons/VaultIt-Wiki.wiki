@@ -1,2 +1,2 @@
-## 1.0 (Not yet released)
+## 1.0.0.0
 * Initial release
