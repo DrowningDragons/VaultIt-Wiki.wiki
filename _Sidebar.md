@@ -35,6 +35,7 @@ _Getting the most out of VaultIt_
 ## Extras
 
  * [NinjaCharacter Integration](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Ninja-Character-Integration)
+ * [GASCompanion Integration](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/GASCompanion-Integration)
  * [UE5 Support](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/UE5-Support) [[ V ]](https://youtu.be/7eHl65so4QA)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/FAQ)
