@@ -15,6 +15,8 @@ However, it cannot do everything for you. After adding `VIGASCompanionBridge` an
 
 Reparent your `VICharacter` BP to `VIModularCharacter` or `VIModularPlayerStateCharacter` after adding the plugin to your project.
 
+If using `ModularPlayerState`, then use `VIModularPlayerState` instead
+
 ## VaultIt.uplugin
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_uplugin.png)
