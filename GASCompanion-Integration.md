@@ -19,6 +19,8 @@ Reparent your `VICharacter` BP to `VIModularCharacter` or `VIModularPlayerStateC
 
 If using `ModularPlayerState`, then use `VIModularPlayerState` instead
 
+# Screenshots
+
 ## VaultIt.uplugin
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_uplugin.png)
