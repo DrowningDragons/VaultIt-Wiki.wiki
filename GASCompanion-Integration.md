@@ -12,3 +12,15 @@ However, it cannot do everything for you. After adding `VIGASCompanionBridge` an
 1. Parent `VIAbilitySystemComponent` to `UMGCAbilitySystemComponent` instead of `UAbilitySystemComponent` and include `#include "Abilities/MGCAbilitySystemComponent.h"` instead of `#include "AbilitySystemComponent.h"`
 
 Simply reparent your `VICharacter` BP to `VIModularCharacter` or `VIModularPlayerStateCharacter` after adding the plugin to your project.
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_uplugin.png)
+
+![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/GASCompanionIntegration_uplugin.png)
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_Buildcs.png)
+
+![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/GASCompanionIntegration_Buildcs.png)
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_ParentASC.png)
+
+![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/GASCompanionIntegration_ParentASC.png)
