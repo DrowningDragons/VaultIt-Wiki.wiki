@@ -1,8 +1,6 @@
-_**Tutorial Level: `Intermediate / Advanced`**_
+_**Tutorial Level: `Intermediate`**_
 
-_**Note:** Difficulty depends on what you're trying to achieve_
-
-_**Only available for UE4.27**_
+_**Note:** Only available for UE4.27_
 
 ***
 
