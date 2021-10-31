@@ -13,6 +13,8 @@ However, it cannot do everything for you. After adding `VIGASCompanionBridge` an
 1. Add `"ModularGASCompanion"` to `VaultIt.Build.cs` `PublicDependencyModuleNames`
 1. Parent `VIAbilitySystemComponent` to `UMGCAbilitySystemComponent` instead of `UAbilitySystemComponent` and include `#include "Abilities/MGCAbilitySystemComponent.h"` instead of `#include "AbilitySystemComponent.h"`
 
+# Blueprint Setup
+
 Reparent your `VICharacter` BP to `VIModularCharacter` or `VIModularPlayerStateCharacter` after adding the plugin to your project.
 
 If using `ModularPlayerState`, then use `VIModularPlayerState` instead
