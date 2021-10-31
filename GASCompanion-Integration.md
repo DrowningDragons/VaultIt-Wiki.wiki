@@ -13,13 +13,19 @@ However, it cannot do everything for you. After adding `VIGASCompanionBridge` an
 
 Simply reparent your `VICharacter` BP to `VIModularCharacter` or `VIModularPlayerStateCharacter` after adding the plugin to your project.
 
+## VaultIt.uplugin
+
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_uplugin.png)
 
 ![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/GASCompanionIntegration_uplugin.png)
 
+## VaultIt.Build.cs
+
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_Buildcs.png)
 
 ![ProjectSetup_GameplayTags](https://github.com/DrowningDragons/VaultIt-Wiki/blob/main/GASCompanionIntegration_Buildcs.png)
+
+## VIAbilitySystemComponent.h
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/VaultIt-Wiki/main/GASCompanionIntegration_ParentASC.png)
 
