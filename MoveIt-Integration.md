@@ -20,7 +20,7 @@ It is recommended (but not required) that all plugins go in your project folder 
 
 # Tutorial
 
-1. [Download the plugin here](https://github.com/DrowningDragons/MIVIBridge)
+1. [Download the plugin here](https://github.com/DrowningDragons/MIVIBridge) - You must clone the repo instead of downloading, because of an issue with Git LFS (otherwise the animation blueprint asset wont be available)
 1. Add `MIVIBridge`, `VaultIt!`, and `MoveIt!` to your project and they will enable on next load.
     * `MIVIBridge` can not provide `VaultIt!` or `MoveIt!` for you, without these it cannot be compiled
       * If you are using a C++ project then open the .sln and build
@@ -34,6 +34,7 @@ To get `MoveIt!` setup [check out the MoveIt! wiki](https://github.com/DrowningD
 # Blueprints
 
 1. For the character blueprint, you can just duplicate one from the base `VaultIt Content` folder then reparent it from `VICharacter` to `MIVICharacter`
+    * Make sure to change `Add Movement Input` to `Add Forward Movement Input` and `Add Right Movement Input`
 1. For Animation Blueprint, you should inherit from `MIVIAnimInstance` or for the first person mesh if using one, from `MIVIAnimInstanceFP`
     * In the `MIVIBridge Content` folder you can find an example animation blueprint to see where MoveIt wants you to put the VaultIt specific logic
         * Don't attempt to use this animation blueprint, it will become outdated and is missing a lot
