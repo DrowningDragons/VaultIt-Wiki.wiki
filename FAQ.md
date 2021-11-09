@@ -29,3 +29,6 @@ This is an indication that your collision meshes are poor, test it in a simple e
 
 ## I'm getting unresolved external symbols when extending VaultIt in C++
 At minimum your `.Build.cs` must add the following to `PublicDependencyModuleNames`: `"VaultIt"`, `"GameplayAbilities"`, `"VIMotionWarping"`
+
+## When copying the setup from an animation blueprint my booleans are greyed out
+This is a UE4 bug, you need to delete the copied booleans, and then put them back manually
