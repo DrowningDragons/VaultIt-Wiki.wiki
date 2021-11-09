@@ -23,14 +23,13 @@ If it is driven by the first person animation and other players see this, they a
 
 If it is driven by the third person animation and you're in first person, you need to ensure that your animations line up with the third person! This is the way to go in most cases.
 
+## You should always use third person animation to drive the first person animation
+Unless it is a single player game and you're setting up the local player
+
 # Making vault play another montage on another mesh
 
-Use FP anim instance to TMap the corresponding animation and if it just started vaulting then play it and stop if it stops vaulting
+Whether you are using the first person or third person (usually the case) to play the actual driving animation, you will need to make the other mesh play a corresponding animation.
 
-TODO: Montage Link Map
+There is no video tutorial for this. To learn how to accomplish it, have a look at `VaultIt Content\Anims\FirstPerson_AnimBP` - there is also a C++ version of this prepared for you, but the blueprint version shows how the logic works for those who don't use C++.
 
-Optionally use blend settings from TP anim
-
-# Playing multiple synced animations when vaulting
-
-Added to GA_Vault
+This tutorial is simply here to inform you on how to find the information you need to accomplish it as all games have different goals with these kinds of systems.
