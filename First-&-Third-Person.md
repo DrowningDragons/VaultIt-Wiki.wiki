@@ -18,7 +18,7 @@ You must decide if your vaulting is driven by the first person or the third pers
 
 If it is driven by the first person animation and other players see this, they are going to see some odd results.
 
-If it is driven by the third person animation and you're in first person, you need to ensure that your animations line up with the third person! This is the way to go in most cases.
+If it is driven by the third person animation and you're in first person, you need to ensure that your animations line up with the third person! This is the way to go in most cases and the example provided achieves exactly this.
 
 ## You should always use third person animation to drive the first person animation
 Unless it is a single player game and you're setting up the local player
