@@ -12,7 +12,7 @@ Vaulting is driven by root motion. Games that have first person generally have t
 _Only one animation can drive the root motion, the other must only be cosmetic._
 
 # Should I use first or third person for root motion?
-If you're doing a single player game, none of this really matters, you just play the animation for the view you're in and prevent changing view during the animation, and you're done.
+If you're doing a single player game, none of this really matters, you just play the animation for the view you're in and prevent changing view during the animation, and you're done. If you want to be able to change the view or are not doing a single player game, read on.
 
 You must decide if your vaulting is driven by the first person or the third person animation.
 
