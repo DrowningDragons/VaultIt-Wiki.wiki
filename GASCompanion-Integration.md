@@ -2,6 +2,8 @@ _**Tutorial Level: `Intermediate`**_
 
 _**Note:** Only available for UE4.27_
 
+_As GASCompanion undergoes updates this may cease to function correctly and updates will depend on the changes and request for support_
+
 ***
 
 _**Requires GASCompanion version 3.1.0 or higher**_
