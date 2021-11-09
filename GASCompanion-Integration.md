@@ -1,8 +1,8 @@
-# This does not currently work
-
 _**Tutorial Level: `Intermediate`**_
 
 _**Note:** Only available for UE4.27_
+
+***
 
 _**Requires GASCompanion version 3.1.0 or higher**_
 
