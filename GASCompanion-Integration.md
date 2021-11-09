@@ -4,9 +4,11 @@ _**Tutorial Level: `Intermediate`**_
 
 _**Note:** Only available for UE4.27_
 
+_**Requires GASCompanion version 3.1.0 or higher**_
+
 ***
 
-[This free plugin `VIGASCompanionBridge` is available](https://github.com/DrowningDragons/comingsoon) that bridges GASCompanion with VaultIt.
+[This free plugin `VIGASCompanionBridge` is available](https://github.com/DrowningDragons/VIGASCompanionBridge) that bridges GASCompanion with VaultIt.
 
 However, it cannot do everything for you. After adding `VIGASCompanionBridge` and `GASCompanion` and `VaultIt` to your project you must follow these steps (and do them anytime you update `VaultIt!`):
 1. Add `GASCompanion` to `VaultIt.uplugin` under `"Plugins"`
