@@ -4,7 +4,7 @@ _**Note:** Difficulty depends on what you're trying to achieve_
 
 ***
 
-[This free plugin `VIACFBridge` is available](https://github.com/DrowningDragons/comingsoon) that bridges ACF with VaultIt.
+[This free plugin `VIACFBridge` is available](https://github.com/DrowningDragons/VIACFBridge) that bridges ACF with VaultIt.
 
 1. Add all plugins to your project
 1. Complete [Project Setup](https://github.com/DrowningDragons/VaultIt-Wiki/wiki/Project-Setup)
