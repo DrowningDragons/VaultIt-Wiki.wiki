@@ -1,3 +1,6 @@
+## 1.0.0.2 (Not released)
+* Tidied up message logging when error occurs (was mentioning wrong class)
+
 ## 1.0.0.1
 * Bug fix for UE5 where `FMotionDeltaTrack` and `FMotionDeltaTrackContainer` caused a conflict
 
