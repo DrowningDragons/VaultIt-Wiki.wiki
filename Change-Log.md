@@ -1,4 +1,6 @@
 ## 1.0.0.2 (Not released)
+
+* Fixed potential name clashes in `VIAbilitySystemComponent` and `VIGameplayAbility` (now prefixed VI)
 * Tidied up message logging when error occurs (was mentioning wrong class)
 
 ## 1.0.0.1
