@@ -1,4 +1,4 @@
-## 1.0.0.2 (Not released)
+## 1.0.0.2
 
 * Fixed potential name clashes in `VIAbilitySystemComponent` and `VIGameplayAbility` (structs now prefixed VI)
 * Tidied up message logging when error occurs (was mentioning wrong class)
