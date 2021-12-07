@@ -6,7 +6,7 @@ _**Note:** Difficulty depends on what you're trying to achieve_
 
 ***
 
-_All integration plugins are designed to do the heavy lifting and not offer a complete solution. The animation instance at the very least isn't usable as-is_
+_All integration plugins are designed to do the heavy lifting and not offer a complete solution. The animation instance at the very least isn't usable as-is because it's hard-coded to VICharacterBase to query "Is Vaulting"_
 
 ***
 
