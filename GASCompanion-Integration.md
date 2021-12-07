@@ -6,6 +6,10 @@ _As GASCompanion undergoes updates this may cease to function correctly and upda
 
 ***
 
+_All integration plugins are designed to do the heavy lifting and not offer a complete solution. The animation instance at the very least isn't usable as-is because it's hard-coded to VICharacterBase to query "Is Vaulting"_
+
+***
+
 _**Requires GASCompanion version 3.1.0 or higher**_
 
 ***
