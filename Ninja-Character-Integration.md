@@ -1,8 +1,12 @@
-_**Tutorial Level: `Beginner / Intermediate / Advanced`**_
+_**Tutorial Level: `Intermediate / Advanced`**_
 
 _**Note:** Difficulty depends on what you're trying to achieve_
 
 **Warning:** There is a bug in NinjaCharacter itself where it teleports root motion incorrectly more based on latency and axis direction away from Z-Up.
+
+***
+
+_All integration plugins are designed to do the heavy lifting and not offer a complete solution. The animation instance at the very least isn't usable as-is_
 
 ***
 
