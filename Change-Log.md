@@ -1,3 +1,6 @@
+## 1.0.1.1
+* Fixed replication bit not incrementing
+
 ## 1.0.1.0
 * UE5 Support Added
 * Minor optimizations and cleanup of code-base
