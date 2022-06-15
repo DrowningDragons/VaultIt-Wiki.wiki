@@ -8,6 +8,10 @@ _All integration plugins are designed to do the heavy lifting and not offer a co
 
 ***
 
+WARNING: There is no guarantee that these plugins will be updated with future releases to the bridged plugin itself or Unreal Engine
+
+***
+
 [This free plugin `VIACFBridge` is available](https://github.com/DrowningDragons/VIACFBridge) that bridges ACF with VaultIt.
 
 1. Add all plugins to your project (VaultIt, ACF, VIACFBridge)
