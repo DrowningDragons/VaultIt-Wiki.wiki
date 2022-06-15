@@ -10,6 +10,10 @@ _All integration plugins are designed to do the heavy lifting and not offer a co
 
 ***
 
+WARNING: There is no guarantee that these plugins will be updated with future releases to the bridged plugin itself or Unreal Engine. Do not buy VaultIt if this is a dealbreaker for you.
+
+***
+
 _**Requires GASCompanion version 3.1.0 or higher**_
 
 ***
