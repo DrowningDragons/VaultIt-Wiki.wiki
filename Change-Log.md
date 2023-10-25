@@ -1,7 +1,7 @@
 ## 1.1.0.0
 * These are BREAKING changes, do not update existing projects if you don't want to redo some work
 * VIMotionWarpingComponent removed, engine MotionWarpingComponent is used instead
-  * This was needed originally to support 4.26 and 4.27, but is now cumbersome
+  * This was needed originally to support 4.26 and 4.27, but becomes more cumbersome with each engine update
   * Do not update if you don't want to replace your motion warping notifies (they will be lost)
   * Make sure to check your settings as they're no longer defaulted to the correct values (compare it to the montages that come with VaultIt)
   * Make sure to update your GetMotionWarpingComponent Interface override if you are using Blueprint - this will be returning nullptr
