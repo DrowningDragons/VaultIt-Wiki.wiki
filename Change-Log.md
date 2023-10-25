@@ -8,6 +8,7 @@
 * UE5.2 and 5.3 Support Added
 * Make engine agnostic (remove bEnforceIWYU, preprocessor macros for engine versions)
 * Clean up code-base
+* Switched to EnhancedInput
 
 ## 1.0.1.2
 * UE5.1 Support Added
